@@ -1,425 +1,725 @@
 origin_code,origin_city,destination_code,destination_city,lowest_round_trip_usd,departure_date,fares_count,updated_at,source,license
-LON,"London",DUB,"Dublin",33,2026-12-10,41,2026-11-23T09:01:00.190811+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-BCN,"Barcelona",ROM,"Rome",33,2027-01-12,120,2026-11-23T07:01:02.041924+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-LON,"London",MAD,"Madrid",34,2027-01-16,62,2026-11-23T02:00:57.767871+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-LAS,"Las Vegas",SFO,"San Francisco",35,2027-01-16,8,2026-11-24T04:01:03.802106+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-SFO,"San Francisco",LAS,"Las Vegas",36,2027-01-09,15,2026-11-24T05:01:01.47772+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-DUB,"Dublin",LON,"London",37,2026-12-05,28,2026-11-23T09:01:01.532793+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-BCN,"Barcelona",LON,"London",37,2026-12-08,90,2026-11-23T06:01:04.553213+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-FRA,"Frankfurt",LON,"London",38,2027-01-24,108,2026-11-23T16:01:02.492753+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-LAX,"Los Angeles",SFO,"San Francisco",40,2027-01-07,35,2026-11-24T13:01:03.417054+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-LON,"London",BCN,"Barcelona",41,2026-12-05,95,2026-11-23T06:01:04.553213+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-MAD,"Madrid",LON,"London",41,2026-12-14,73,2026-11-23T01:01:03.075462+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-ROM,"Rome",BCN,"Barcelona",42,2027-01-12,141,2026-11-23T07:01:04.25494+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-LAX,"Los Angeles",LAS,"Las Vegas",42,2027-01-04,40,2026-11-25T01:01:07.218492+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-MDE,"Medellin",BOG,"Bogota",43,2027-01-24,7,2026-11-22T22:01:00.246144+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-BOG,"Bogota",MDE,"Medellin",43,2027-01-24,24,2026-11-22T22:01:00.246144+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-PAR,"Paris",BCN,"Barcelona",44,2027-01-16,164,2026-11-23T06:01:07.453934+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-LON,"London",FRA,"Frankfurt",47,2027-02-06,30,2026-11-23T16:01:02.492753+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-MAD,"Madrid",ROM,"Rome",48,2027-01-26,56,2026-11-23T02:01:00.990697+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-BCN,"Barcelona",BER,"Berlin",48,2027-01-14,153,2026-11-23T07:01:05.757841+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-LAS,"Las Vegas",LAX,"Los Angeles",48,2026-12-30,15,2026-11-25T15:01:08.060288+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-SFO,"San Francisco",LAX,"Los Angeles",48,2027-01-20,26,2026-11-24T13:01:02.330904+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-MAD,"Madrid",LIS,"Lisbon",50,2026-12-10,67,2026-11-23T04:01:03.367455+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-LON,"London",ROM,"Rome",51,2026-12-02,58,2026-11-23T08:01:02.413251+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-BCN,"Barcelona",PAR,"Paris",52,2026-12-12,248,2026-11-23T06:01:07.453934+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-ROM,"Rome",LON,"London",52,2027-02-03,63,2026-11-23T08:01:02.413251+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-ROM,"Rome",PAR,"Paris",53,2027-01-28,332,2026-11-23T13:01:07.721627+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-PMI,"Palma de Mallorca",BER,"Berlin",54,2026-12-24,8,2026-11-23T18:01:01.247789+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-ROM,"Rome",MAD,"Madrid",54,2027-01-11,68,2026-11-23T02:01:00.990697+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-LIS,"Lisbon",MAD,"Madrid",55,2027-02-20,105,2026-11-23T04:01:03.367455+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-BER,"Berlin",BCN,"Barcelona",56,2027-01-11,250,2026-11-23T08:01:00.258072+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-FRA,"Frankfurt",PMI,"Palma de Mallorca",57,2026-12-02,63,2026-11-23T15:01:01.440803+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-LON,"London",LIS,"Lisbon",58,2027-01-23,55,2026-11-23T11:01:02.067724+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-BER,"Berlin",LON,"London",63,2027-01-20,102,2026-11-23T19:01:01.592958+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-BER,"Berlin",ROM,"Rome",64,2026-12-05,188,2026-11-23T20:01:02.209427+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-LIS,"Lisbon",LON,"London",64,2027-01-18,74,2026-11-23T11:01:03.442005+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-CUN,"Cancun",MEX,"Mexico City",64,2027-01-14,37,2026-11-22T19:01:00.727791+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-PAR,"Paris",LON,"London",65,2026-12-09,128,2026-11-23T08:01:01.396788+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-PAR,"Paris",ROM,"Rome",65,2027-02-17,187,2026-11-23T13:01:04.701433+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-SAO,"Sao Paulo",RIO,"Rio de Janeiro",65,2027-02-18,309,2026-11-26T10:01:05.498067+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-ZRH,"Zurich",LON,"London",66,2026-12-05,38,2026-11-23T21:01:02.426086+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-PAR,"Paris",MAD,"Madrid",68,2027-01-30,103,2026-11-23T02:00:59.882152+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-LON,"London",PAR,"Paris",68,2026-12-08,138,2026-11-23T08:01:01.396788+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-LON,"London",BER,"Berlin",68,2027-02-28,65,2026-11-23T19:01:04.250354+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-PAR,"Paris",LIS,"Lisbon",70,2027-01-14,170,2026-11-23T13:01:07.721627+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-BER,"Berlin",PMI,"Palma de Mallorca",74,2026-12-05,53,2026-11-23T18:01:01.247789+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-LON,"London",VIE,"Vienna",75,2027-01-19,68,2026-11-23T20:01:03.301153+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-MEX,"Mexico City",CUN,"Cancun",76,2027-02-02,95,2026-11-22T18:01:00.216856+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-LIS,"Lisbon",PAR,"Paris",76,2027-01-08,165,2026-11-23T14:01:01.311466+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-VIE,"Vienna",PMI,"Palma de Mallorca",77,2027-01-18,40,2026-11-23T21:01:01.997445+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-PAR,"Paris",BER,"Berlin",79,2027-01-31,143,2026-11-23T20:01:01.230093+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-RIO,"Rio de Janeiro",SAO,"Sao Paulo",79,2027-02-18,69,2026-11-26T11:01:05.113761+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-ROM,"Rome",BER,"Berlin",79,2026-12-10,104,2026-11-23T20:01:02.209427+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-MAD,"Madrid",PAR,"Paris",81,2027-01-13,185,2026-11-23T02:00:59.882152+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-VIE,"Vienna",LON,"London",81,2027-02-05,72,2026-11-23T20:01:03.301153+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-AMS,"Amsterdam",LON,"London",84,2026-12-10,71,2026-11-23T09:01:00.190811+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-IST,"Istanbul",ATH,"Athens",86,2027-02-11,408,2026-11-23T04:01:01.853248+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-ATH,"Athens",IST,"Istanbul",86,2026-12-08,105,2026-11-23T04:01:01.853248+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-BER,"Berlin",PAR,"Paris",87,2027-02-10,266,2026-11-23T19:01:05.492329+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-LON,"London",ATH,"Athens",89,2027-02-05,36,2026-11-23T11:01:00.915447+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-LON,"London",ZRH,"Zurich",93,2027-01-29,24,2026-11-23T21:01:03.028166+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-MUC,"Munich",LON,"London",94,2026-12-02,71,2026-11-23T17:01:03.014925+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-LON,"London",AMS,"Amsterdam",96,2026-12-10,51,2026-11-23T09:00:59.460067+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-MUC,"Munich",BCN,"Barcelona",98,2027-03-04,90,2026-11-23T18:01:00.562935+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-ATH,"Athens",LON,"London",100,2026-12-11,41,2026-11-23T11:01:02.067724+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-BER,"Berlin",MAD,"Madrid",100,2027-02-26,127,2026-11-23T05:01:00.908085+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-MAD,"Madrid",BER,"Berlin",101,2027-02-09,99,2026-11-23T05:01:00.053394+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-ORL,"Orlando",BOS,"Boston",101,2027-01-23,8,2026-11-25T22:01:06.577375+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-BER,"Berlin",IST,"Istanbul",102,2026-11-29,495,2026-11-23T19:01:04.250354+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-BOG,"Bogota",CTG,"Cartagena",102,2027-02-05,29,2026-11-22T22:01:00.931804+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-ORL,"Orlando",CHI,"Chicago",105,2027-01-14,8,2026-11-24T10:01:25.962019+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-NYC,"New York",ORL,"Orlando",106,2027-02-01,131,2026-11-24T14:01:02.416756+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-CTG,"Cartagena",BOG,"Bogota",106,2026-11-27,1,2026-11-22T22:01:00.931804+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-IST,"Istanbul",BER,"Berlin",108,2026-12-05,186,2026-11-23T19:01:05.492329+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-MUC,"Munich",PMI,"Palma de Mallorca",110,2027-04-17,50,2026-11-23T17:01:01.528175+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-BCN,"Barcelona",AMS,"Amsterdam",112,2027-01-13,116,2026-11-23T07:01:04.25494+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-PMI,"Palma de Mallorca",VIE,"Vienna",116,2026-12-17,4,2026-11-23T21:01:02.426086+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-BCN,"Barcelona",MUC,"Munich",117,2027-01-16,78,2026-11-23T18:01:00.562935+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-AMS,"Amsterdam",BCN,"Barcelona",117,2026-12-12,105,2026-11-23T07:01:05.757841+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-FRA,"Frankfurt",IST,"Istanbul",118,2026-12-06,458,2026-11-23T15:01:04.9203+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-ORL,"Orlando",NYC,"New York",119,2027-01-13,89,2026-11-24T13:01:03.417054+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-NYC,"New York",MIA,"Miami",119,2027-02-04,403,2026-11-24T09:01:40.685294+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-IST,"Istanbul",FRA,"Frankfurt",121,2026-12-26,161,2026-11-23T16:01:01.432784+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-BOS,"Boston",ORL,"Orlando",128,2027-01-30,25,2026-11-24T16:01:05.967927+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-LON,"London",MUC,"Munich",130,2026-12-24,44,2026-11-23T18:00:59.818199+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-MIA,"Miami",NYC,"New York",130,2027-01-07,264,2026-11-24T09:01:47.951561+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-SIN,"Singapore",DPS,"Bali",131,2027-01-06,182,2026-11-24T00:01:02.315295+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-LIS,"Lisbon",AMS,"Amsterdam",132,2027-01-14,115,2026-11-23T22:01:04.148233+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-CHI,"Chicago",ORL,"Orlando",134,2027-01-23,28,2026-11-24T10:01:10.194858+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-PMI,"Palma de Mallorca",FRA,"Frankfurt",135,2026-11-27,5,2026-11-23T15:01:02.713083+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-LAX,"Los Angeles",CHI,"Chicago",137,2027-02-20,35,2026-11-24T23:01:02.274755+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-DPS,"Bali",SIN,"Singapore",137,2027-02-19,258,2026-11-24T00:01:02.315295+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-AMS,"Amsterdam",LIS,"Lisbon",143,2027-01-10,120,2026-11-23T22:01:04.148233+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-LON,"London",IST,"Istanbul",144,2027-02-17,636,2026-11-23T10:01:06.507548+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-IST,"Istanbul",LON,"London",146,2027-02-14,849,2026-11-23T10:01:06.507548+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-CHI,"Chicago",MIA,"Miami",146,2027-01-10,68,2026-11-24T22:01:01.15814+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-CHI,"Chicago",LAX,"Los Angeles",149,2027-02-04,51,2026-11-24T22:01:02.079297+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-PUJ,"Punta Cana",NYC,"New York",155,2026-12-22,12,2026-11-25T16:01:11.429437+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-CHI,"Chicago",NYC,"New York",155,2026-12-31,92,2026-11-24T23:01:02.274755+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-CUN,"Cancun",MIA,"Miami",155,2026-12-08,8,2026-11-25T13:01:09.837833+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-MIA,"Miami",LAS,"Las Vegas",157,2027-02-10,45,2026-11-25T00:01:06.277898+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-NYC,"New York",LAS,"Las Vegas",158,2027-01-16,137,2026-11-25T02:01:02.29459+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-TYO,"Tokyo",SEL,"Seoul",162,2026-12-09,133,2026-11-24T01:01:04.746774+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-SEL,"Seoul",TYO,"Tokyo",164,2026-12-26,469,2026-11-24T02:01:03.156119+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-AMS,"Amsterdam",ROM,"Rome",164,2027-01-04,101,2026-11-23T22:01:02.295497+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-ROM,"Rome",AMS,"Amsterdam",165,2027-02-01,97,2026-11-23T22:01:02.295497+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-HKG,"Hong Kong",BKK,"Bangkok",165,2027-01-09,85,2026-11-23T03:00:59.510153+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-LAX,"Los Angeles",NYC,"New York",165,2027-03-01,354,2026-11-24T10:01:38.978732+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-SCL,"Santiago",BUE,"Buenos Aires",166,2027-01-13,59,2026-11-26T01:01:03.788187+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-SIN,"Singapore",BKK,"Bangkok",169,2027-02-10,115,2026-11-23T23:01:05.091943+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-MVD,"Montevideo",BUE,"Buenos Aires",171,2027-01-27,8,2026-11-26T06:01:06.438699+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-BUE,"Buenos Aires",SCL,"Santiago",177,2027-04-18,130,2026-11-26T00:01:04.835871+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-BKK,"Bangkok",SIN,"Singapore",177,2027-02-05,357,2026-11-24T00:01:00.881035+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-BKK,"Bangkok",HKG,"Hong Kong",178,2027-02-24,180,2026-11-23T03:01:00.475693+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-LIM,"Lima",SCL,"Santiago",178,2027-03-14,22,2026-11-23T00:01:00.609501+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-CHI,"Chicago",LAS,"Las Vegas",179,2026-12-02,60,2026-11-25T02:01:02.968125+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-SCL,"Santiago",LIM,"Lima",180,2027-04-01,22,2026-11-23T00:01:01.195549+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-BUE,"Buenos Aires",MVD,"Montevideo",180,2027-03-10,29,2026-11-26T06:01:05.288947+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-LAS,"Las Vegas",CHI,"Chicago",181,2026-11-27,4,2026-11-25T02:01:02.29459+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-PMI,"Palma de Mallorca",MUC,"Munich",182,2026-12-06,17,2026-11-23T17:01:02.398315+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-MIA,"Miami",LAX,"Los Angeles",189,2026-12-01,79,2026-11-24T20:01:02.130783+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-LAS,"Las Vegas",MIA,"Miami",196,2026-12-09,24,2026-11-24T05:01:03.39872+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-MIA,"Miami",BOG,"Bogota",201,2027-02-13,28,2026-11-25T10:01:05.506875+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-YTO,"Toronto",CUN,"Cancun",208,2027-03-07,81,2026-11-23T03:01:01.310042+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-MIA,"Miami",CHI,"Chicago",210,2026-12-08,14,2026-11-24T22:01:02.079297+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-FRA,"Frankfurt",DXB,"Dubai",213,2027-01-26,212,2026-11-23T16:01:04.391917+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-LAX,"Los Angeles",MEX,"Mexico City",215,2027-01-27,43,2026-11-25T02:01:02.968125+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-NYC,"New York",CHI,"Chicago",219,2026-12-02,116,2026-11-24T23:01:03.345858+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-ORL,"Orlando",PUJ,"Punta Cana",220,2027-01-15,10,2026-11-25T03:01:04.403418+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-BOS,"Boston",MIA,"Miami",224,2027-02-02,58,2026-11-25T21:01:05.841856+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-LAX,"Los Angeles",MIA,"Miami",227,2027-01-06,67,2026-11-24T20:01:01.561194+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-LAS,"Las Vegas",NYC,"New York",232,2026-12-30,38,2026-11-25T01:01:07.218492+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-BOS,"Boston",PUJ,"Punta Cana",232,2026-12-29,20,2026-11-24T16:01:04.594155+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-DXB,"Dubai",LON,"London",233,2027-02-03,418,2026-11-23T10:01:03.03943+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-HKG,"Hong Kong",TYO,"Tokyo",239,2026-12-02,149,2026-11-24T02:01:05.932163+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-LON,"London",DXB,"Dubai",239,2027-02-08,485,2026-11-23T09:01:01.532793+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-CHI,"Chicago",MEX,"Mexico City",251,2027-02-27,51,2026-11-24T06:01:01.288725+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-MEX,"Mexico City",LAS,"Las Vegas",254,2027-01-19,18,2026-11-25T15:01:08.060288+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-NYC,"New York",SFO,"San Francisco",258,2026-12-09,74,2026-11-24T17:01:06.761564+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-BUE,"Buenos Aires",SAO,"Sao Paulo",260,2026-12-29,92,2026-11-25T23:01:04.476015+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-NYC,"New York",LAX,"Los Angeles",262,2027-02-09,309,2026-11-24T10:01:32.155502+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-RIO,"Rio de Janeiro",SCL,"Santiago",262,2027-03-04,30,2026-11-26T13:01:05.050681+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-SAO,"Sao Paulo",SCL,"Santiago",266,2026-12-21,128,2026-11-26T10:01:03.973422+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-NYC,"New York",MEX,"Mexico City",267,2027-03-06,59,2026-11-25T16:01:11.429437+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-TYO,"Tokyo",HKG,"Hong Kong",269,2026-12-12,27,2026-11-24T02:01:05.932163+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-SCL,"Santiago",SAO,"Sao Paulo",269,2026-12-26,31,2026-11-26T10:01:05.498067+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-MIA,"Miami",PUJ,"Punta Cana",275,2027-02-19,32,2026-11-24T12:01:04.857645+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-LAX,"Los Angeles",CUN,"Cancun",275,2027-01-24,74,2026-11-25T05:01:03.860244+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-BUE,"Buenos Aires",RIO,"Rio de Janeiro",276,2027-04-06,346,2026-11-26T00:01:03.537303+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-MEX,"Mexico City",BOG,"Bogota",279,2027-04-12,26,2026-11-22T19:01:01.22481+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-BUE,"Buenos Aires",LIM,"Lima",279,2027-04-22,86,2026-11-26T01:01:04.825798+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-SAO,"Sao Paulo",BUE,"Buenos Aires",279,2026-12-07,239,2026-11-25T23:01:05.9603+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-MEX,"Mexico City",LAX,"Los Angeles",282,2027-01-26,28,2026-11-25T03:01:03.866721+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-DXB,"Dubai",FRA,"Frankfurt",282,2027-01-19,42,2026-11-23T16:01:04.391917+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-MEX,"Mexico City",MIA,"Miami",284,2027-03-01,18,2026-11-25T13:01:07.888549+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-PUJ,"Punta Cana",ORL,"Orlando",288,2027-02-10,2,2026-11-24T06:00:59.835852+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-CHI,"Chicago",CUN,"Cancun",290,2027-02-25,58,2026-11-24T06:01:01.973571+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-LIM,"Lima",BOG,"Bogota",290,2027-02-04,13,2026-11-22T22:00:59.674826+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-CUN,"Cancun",NYC,"New York",292,2027-01-15,13,2026-11-24T11:02:07.06341+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-LAX,"Los Angeles",BOS,"Boston",292,2026-12-12,16,2026-11-24T16:01:03.668668+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-CUN,"Cancun",YTO,"Toronto",298,2026-12-26,7,2026-11-23T04:00:58.862149+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-NYC,"New York",CUN,"Cancun",300,2027-02-06,159,2026-11-24T11:02:01.113379+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-SCL,"Santiago",RIO,"Rio de Janeiro",300,2027-01-13,55,2026-11-26T13:01:05.050681+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-BOG,"Bogota",MIA,"Miami",300,2027-01-10,26,2026-11-25T11:01:05.479029+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-RIO,"Rio de Janeiro",BUE,"Buenos Aires",301,2027-03-04,100,2026-11-26T00:01:04.835871+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-MIA,"Miami",BOS,"Boston",301,2026-12-03,12,2026-11-24T15:01:03.921899+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-DXB,"Dubai",DEL,"Delhi",304,2027-05-12,193,2026-11-23T23:01:04.180913+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-BOS,"Boston",LON,"London",305,2027-02-08,19,2026-11-24T15:01:02.288437+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-MIA,"Miami",CUN,"Cancun",306,2027-05-10,62,2026-11-25T13:01:09.837833+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-MEX,"Mexico City",LIM,"Lima",307,2026-11-26,58,2026-11-22T20:00:59.963653+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-DXB,"Dubai",BKK,"Bangkok",310,2027-02-16,864,2026-11-23T23:01:01.22135+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-SYD,"Sydney",DPS,"Bali",312,2027-02-20,151,2026-11-24T01:01:01.732343+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-SFO,"San Francisco",MEX,"Mexico City",312,2027-02-11,30,2026-11-25T08:01:07.31828+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-BOS,"Boston",LAX,"Los Angeles",313,2027-01-30,24,2026-11-24T15:01:03.921899+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-SFO,"San Francisco",NYC,"New York",313,2026-12-07,67,2026-11-24T17:01:06.761564+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-PUJ,"Punta Cana",MIA,"Miami",314,2027-01-13,10,2026-11-24T12:01:04.857645+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-LIM,"Lima",MEX,"Mexico City",315,2026-12-24,24,2026-11-22T20:01:00.564196+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-LIM,"Lima",BUE,"Buenos Aires",316,2027-05-06,12,2026-11-26T01:01:04.825798+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-MIA,"Miami",MEX,"Mexico City",316,2027-03-01,36,2026-11-25T13:01:07.888549+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-BOG,"Bogota",LIM,"Lima",317,2027-02-10,26,2026-11-22T21:00:58.440957+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-TYO,"Tokyo",SIN,"Singapore",317,2026-12-07,28,2026-11-24T00:01:03.13171+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-MEX,"Mexico City",CHI,"Chicago",318,2027-04-09,7,2026-11-24T06:01:01.288725+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-NYC,"New York",PUJ,"Punta Cana",319,2027-01-23,87,2026-11-25T16:01:10.182834+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-BOG,"Bogota",ORL,"Orlando",321,2026-12-28,18,2026-11-25T20:01:06.046942+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-SAO,"Sao Paulo",PUJ,"Punta Cana",324,2027-02-28,110,2026-11-26T15:01:11.327439+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-MEX,"Mexico City",NYC,"New York",326,2027-02-09,48,2026-11-25T17:01:06.561578+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-MEX,"Mexico City",ORL,"Orlando",328,2027-06-16,1,2026-11-19T23:28:02.645243+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-ZRH,"Zurich",NYC,"New York",334,2027-01-15,73,2026-11-23T21:01:03.028166+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-YTO,"Toronto",LAS,"Las Vegas",336,2026-12-28,10,2026-11-24T04:01:03.802106+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-DPS,"Bali",SYD,"Sydney",336,2027-02-21,238,2026-11-24T01:01:03.280128+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-DUB,"Dublin",NYC,"New York",337,2027-01-31,48,2026-11-24T11:01:27.894503+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-DEL,"Delhi",DXB,"Dubai",343,2026-12-16,39,2026-11-23T23:01:05.091943+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-NYC,"New York",BOG,"Bogota",344,2027-02-12,93,2026-11-24T15:01:03.278276+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-ORL,"Orlando",CUN,"Cancun",347,2026-12-29,16,2026-11-25T03:01:03.866721+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-MUC,"Munich",NYC,"New York",347,2027-02-17,77,2026-11-23T17:01:02.398315+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-BOG,"Bogota",PTY,"Panama City",347,2026-11-30,10,2026-11-22T23:00:56.535797+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-BOG,"Bogota",CUN,"Cancun",349,2027-02-26,18,2026-11-22T21:00:58.440957+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-TYO,"Tokyo",BKK,"Bangkok",351,2026-12-10,161,2026-11-24T02:01:04.734692+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-NYC,"New York",DUB,"Dublin",353,2027-04-08,23,2026-11-24T10:01:38.978732+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-CUN,"Cancun",ORL,"Orlando",354,2027-01-15,2,2026-11-23T22:01:00.368052+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-PTY,"Panama City",BOG,"Bogota",356,2026-12-10,8,2026-11-22T23:00:57.378364+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-ROM,"Rome",NYC,"New York",358,2027-05-17,106,2026-11-24T08:01:01.810956+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-LIM,"Lima",CUN,"Cancun",358,2027-03-25,8,2026-11-23T00:01:01.195549+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-BOG,"Bogota",SCL,"Santiago",361,2027-03-04,10,2026-11-22T23:00:57.378364+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-MIA,"Miami",CTG,"Cartagena",364,2027-01-11,9,2026-11-25T12:01:07.194695+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-BOG,"Bogota",MEX,"Mexico City",367,2027-02-28,24,2026-11-22T19:01:01.22481+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-SIN,"Singapore",TYO,"Tokyo",367,2026-11-30,48,2026-11-24T00:01:03.13171+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-MIL,"Milan",NYC,"New York",369,2027-04-01,205,2026-11-25T16:01:10.182834+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-MIA,"Miami",MDE,"Medellin",371,2027-01-22,32,2026-11-25T11:01:06.174953+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-FRA,"Frankfurt",NYC,"New York",371,2027-04-09,207,2026-11-23T14:01:03.60641+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-NYC,"New York",FRA,"Frankfurt",371,2027-02-05,60,2026-11-23T14:01:03.60641+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-BKK,"Bangkok",TYO,"Tokyo",372,2027-06-23,625,2026-11-24T02:01:04.734692+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-MIA,"Miami",PTY,"Panama City",373,2026-12-16,39,2026-11-25T13:01:09.157925+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-BOS,"Boston",CUN,"Cancun",373,2027-02-18,10,2026-11-25T21:01:05.841856+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-ROM,"Rome",BOS,"Boston",374,2027-05-17,13,2026-11-25T04:01:04.335613+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-MEX,"Mexico City",SFO,"San Francisco",375,2027-04-19,5,2026-11-25T08:01:07.751345+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-ROM,"Rome",LAX,"Los Angeles",377,2027-05-17,33,2026-11-24T07:01:02.204172+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-NYC,"New York",ROM,"Rome",379,2027-01-12,90,2026-11-24T08:01:01.264149+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-BCN,"Barcelona",NYC,"New York",380,2027-03-02,238,2026-11-25T09:01:12.898488+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-NYC,"New York",BCN,"Barcelona",381,2027-01-13,109,2026-11-25T09:01:12.898488+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-PUJ,"Punta Cana",SAO,"Sao Paulo",382,2027-06-01,14,2026-11-26T15:01:11.327439+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-NYC,"New York",MAD,"Madrid",383,2027-05-07,101,2026-11-24T06:01:01.973571+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-ROM,"Rome",CHI,"Chicago",388,2027-05-17,2,2026-11-24T04:00:59.985279+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-YTO,"Toronto",MEX,"Mexico City",391,2027-03-07,48,2026-11-22T21:00:56.895478+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-PAR,"Paris",NYC,"New York",393,2027-01-21,337,2026-11-24T05:01:04.373592+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-MIA,"Miami",LIM,"Lima",396,2026-11-29,34,2026-11-25T14:01:06.440567+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-MIA,"Miami",SCL,"Santiago",398,2027-01-21,20,2026-11-25T13:01:08.723311+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-LIM,"Lima",MIA,"Miami",398,2027-01-28,7,2026-11-25T14:01:06.440567+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-MAD,"Madrid",NYC,"New York",399,2027-04-30,214,2026-11-24T07:01:01.480504+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-NYC,"New York",PAR,"Paris",402,2027-02-20,131,2026-11-24T05:01:03.39872+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-CUN,"Cancun",LIM,"Lima",404,2027-02-05,8,2026-11-23T00:01:01.903673+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-SCL,"Santiago",BOG,"Bogota",404,2027-07-21,1,2026-11-24T02:01:00.627327+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-AMS,"Amsterdam",NYC,"New York",407,2027-01-23,121,2026-11-24T21:01:01.801887+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-LIS,"Lisbon",NYC,"New York",407,2027-02-08,148,2026-11-25T09:01:11.613797+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-MIA,"Miami",MAD,"Madrid",410,2026-12-29,48,2026-11-25T15:01:08.986123+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-SFO,"San Francisco",CUN,"Cancun",411,2027-01-12,38,2026-11-24T18:01:03.13651+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-SYD,"Sydney",SIN,"Singapore",413,2027-02-16,30,2026-11-24T01:01:03.280128+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-SIN,"Singapore",SYD,"Sydney",413,2027-04-07,77,2026-11-24T01:01:04.746774+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-SAO,"Sao Paulo",ORL,"Orlando",415,2027-02-26,287,2026-11-25T19:01:08.313525+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-LAX,"Los Angeles",BKK,"Bangkok",415,2026-12-03,125,2026-11-24T18:01:06.963517+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-BKK,"Bangkok",DXB,"Dubai",418,2027-02-12,177,2026-11-23T23:01:04.180913+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-SAO,"Sao Paulo",CUN,"Cancun",419,2027-03-28,32,2026-11-26T14:01:05.978872+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-MAD,"Madrid",LAX,"Los Angeles",421,2027-01-28,33,2026-11-24T07:01:02.981722+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-CUN,"Cancun",SFO,"San Francisco",422,2027-02-05,2,2026-11-23T14:01:00.33704+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-LIS,"Lisbon",MIA,"Miami",425,2026-11-30,28,2026-11-25T07:01:02.59017+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-ORL,"Orlando",MEX,"Mexico City",429,2026-12-18,3,2026-11-25T20:01:06.046942+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-ATH,"Athens",NYC,"New York",432,2027-04-16,79,2026-11-24T11:01:37.300536+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-LAX,"Los Angeles",MAD,"Madrid",435,2027-01-04,19,2026-11-24T07:01:02.981722+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-CHI,"Chicago",PAR,"Paris",437,2027-01-24,33,2026-11-25T00:01:06.277898+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-YTO,"Toronto",LON,"London",439,2027-01-15,70,2026-11-23T03:01:00.475693+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-CHI,"Chicago",FRA,"Frankfurt",439,2027-09-23,5,2026-11-24T09:01:53.629766+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-MIA,"Miami",PAR,"Paris",441,2027-04-27,60,2026-11-24T11:02:07.06341+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-MDE,"Medellin",MIA,"Miami",442,2026-12-11,10,2026-11-25T12:01:07.194695+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-ORL,"Orlando",BOG,"Bogota",452,2027-06-24,9,2026-11-25T20:01:05.152026+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-LAX,"Los Angeles",HKG,"Hong Kong",453,2027-01-11,31,2026-11-24T19:01:02.327708+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-NYC,"New York",AMS,"Amsterdam",459,2027-04-21,47,2026-11-24T21:01:00.756011+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-NYC,"New York",ZRH,"Zurich",462,2027-01-15,12,2026-11-23T22:01:01.132512+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-DXB,"Dubai",NYC,"New York",469,2026-12-02,664,2026-11-25T09:01:10.682958+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-LAX,"Los Angeles",SEL,"Seoul",472,2027-08-31,77,2026-11-24T08:00:59.652509+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-LON,"London",NYC,"New York",474,2027-01-21,438,2026-11-24T04:01:03.120301+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-NYC,"New York",MUC,"Munich",475,2027-01-15,17,2026-11-23T17:01:03.014925+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-IST,"Istanbul",NYC,"New York",475,2027-06-07,1139,2026-11-24T11:02:01.113379+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-LAX,"Los Angeles",TYO,"Tokyo",477,2027-09-14,197,2026-11-24T23:01:03.345858+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-NYC,"New York",LON,"London",479,2027-02-17,374,2026-11-24T04:01:01.852072+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-LAX,"Los Angeles",PAR,"Paris",481,2026-11-26,70,2026-11-25T03:01:04.403418+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-CUN,"Cancun",SAO,"Sao Paulo",485,2027-04-22,7,2026-11-26T15:01:10.327284+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-MAD,"Madrid",MIA,"Miami",488,2027-01-22,77,2026-11-25T15:01:08.986123+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-BUE,"Buenos Aires",PUJ,"Punta Cana",488,2026-12-10,125,2026-11-26T02:01:04.239447+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-LON,"London",YTO,"Toronto",490,2027-02-14,71,2026-11-23T03:01:01.310042+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-BOS,"Boston",LIS,"Lisbon",493,2027-01-13,10,2026-11-25T19:01:08.313525+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-CUN,"Cancun",LAX,"Los Angeles",495,2026-12-30,2,2026-11-21T09:01:01.055184+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-LIS,"Lisbon",BOS,"Boston",498,2026-12-28,2,2026-11-25T23:01:05.9603+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-SAO,"Sao Paulo",MIA,"Miami",500,2027-03-12,162,2026-11-25T14:01:05.996321+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-MEX,"Mexico City",YTO,"Toronto",502,2026-12-31,4,2026-11-22T20:01:00.936966+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-NYC,"New York",LIS,"Lisbon",502,2027-04-06,43,2026-11-25T09:01:11.613797+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-MIA,"Miami",LON,"London",502,2027-08-09,25,2026-11-25T11:01:05.479029+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-SCL,"Santiago",PUJ,"Punta Cana",504,2027-03-18,6,2026-11-23T01:01:02.224941+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-CUN,"Cancun",BOG,"Bogota",506,2026-12-03,2,2026-11-25T06:01:05.50651+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-LON,"London",CHI,"Chicago",511,2027-02-14,30,2026-11-25T07:01:03.286499+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-MAD,"Madrid",BOS,"Boston",516,2027-04-16,9,2026-11-25T19:01:06.789134+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-NYC,"New York",DXB,"Dubai",517,2027-04-04,397,2026-11-25T09:01:10.682958+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-BOG,"Bogota",NYC,"New York",520,2027-01-22,20,2026-11-24T15:01:03.278276+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-PAR,"Paris",CHI,"Chicago",521,2027-01-28,22,2026-11-24T05:01:04.373592+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-LON,"London",BKK,"Bangkok",522,2027-03-06,347,2026-11-23T10:01:04.209425+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-LON,"London",BOS,"Boston",524,2027-02-25,12,2026-11-24T08:01:01.810956+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-PAR,"Paris",LAX,"Los Angeles",527,2027-01-30,161,2026-11-25T04:01:03.539284+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-PTY,"Panama City",MIA,"Miami",527,2026-12-22,17,2026-11-25T13:01:09.157925+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-CHI,"Chicago",ROM,"Rome",533,2026-12-12,15,2026-11-24T06:01:00.653616+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-LON,"London",CPT,"Cape Town",533,2026-12-01,141,2026-11-23T12:01:01.68769+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-BOG,"Bogota",BUE,"Buenos Aires",533,2027-04-21,42,2026-11-26T05:01:06.435371+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-ROM,"Rome",MIA,"Miami",533,2027-01-29,37,2026-11-24T12:01:04.142318+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-PAR,"Paris",BOS,"Boston",537,2027-09-29,13,2026-11-24T09:01:28.444753+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-BUE,"Buenos Aires",BOG,"Bogota",539,2027-02-18,52,2026-11-26T05:01:06.435371+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-SAO,"Sao Paulo",NYC,"New York",543,2027-04-22,65,2026-11-24T13:01:02.330904+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-PAR,"Paris",SFO,"San Francisco",544,2027-01-20,26,2026-11-24T17:01:05.633019+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-PAR,"Paris",MIA,"Miami",548,2027-04-07,93,2026-11-24T12:01:03.627284+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-LAX,"Los Angeles",DPS,"Bali",549,2027-05-20,29,2026-11-24T20:01:02.130783+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-LON,"London",DEL,"Delhi",551,2027-01-06,117,2026-11-23T13:01:03.329946+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-BOS,"Boston",DUB,"Dublin",551,2027-04-25,4,2026-11-24T09:01:12.461973+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-NYC,"New York",SAO,"Sao Paulo",559,2027-03-10,31,2026-11-24T13:01:01.42563+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-MAD,"Madrid",CHI,"Chicago",560,2027-04-01,7,2026-11-25T10:01:04.963507+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-MIA,"Miami",ROM,"Rome",561,2027-06-13,14,2026-11-24T12:01:04.142318+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-FRA,"Frankfurt",BKK,"Bangkok",563,2026-11-29,558,2026-11-23T15:01:02.713083+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-LON,"London",LAX,"Los Angeles",564,2027-03-05,148,2026-11-25T01:01:06.173568+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-LON,"London",ORL,"Orlando",565,2027-01-10,9,2026-11-24T14:01:02.911365+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-CUN,"Cancun",BUE,"Buenos Aires",566,2027-04-02,40,2026-11-26T02:01:04.239447+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-SAO,"Sao Paulo",MAD,"Madrid",570,2026-12-07,204,2026-11-26T07:01:05.63304+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-MIA,"Miami",SAO,"Sao Paulo",573,2026-11-26,7,2026-11-25T12:01:07.726272+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-TYO,"Tokyo",NYC,"New York",576,2026-12-25,40,2026-11-25T09:01:08.749538+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-BOS,"Boston",PAR,"Paris",576,2027-01-14,25,2026-11-24T09:01:28.444753+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-FRA,"Frankfurt",CHI,"Chicago",578,2027-01-19,8,2026-11-24T09:01:53.629766+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-SFO,"San Francisco",LON,"London",585,2027-01-01,30,2026-11-24T10:01:32.155502+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-CTG,"Cartagena",MIA,"Miami",594,2026-12-22,2,2026-11-25T12:01:07.726272+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-SCL,"Santiago",MIA,"Miami",595,2027-05-21,11,2026-11-25T13:01:08.723311+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-DEL,"Delhi",LON,"London",597,2027-10-27,42,2026-11-23T13:01:04.701433+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-MIA,"Miami",BUE,"Buenos Aires",598,2027-04-26,27,2026-11-25T08:01:07.751345+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-SFO,"San Francisco",HKG,"Hong Kong",600,2027-02-04,24,2026-11-24T03:00:59.120638+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-PUJ,"Punta Cana",SCL,"Santiago",602,2027-05-01,7,2026-11-23T01:01:03.075462+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-SEL,"Seoul",LAX,"Los Angeles",603,2026-12-17,47,2026-11-24T08:01:01.264149+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-NYC,"New York",IST,"Istanbul",604,2027-02-04,466,2026-11-24T11:01:48.859632+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-MIA,"Miami",RIO,"Rio de Janeiro",605,2027-01-31,41,2026-11-25T18:01:07.654286+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-MAD,"Madrid",LIM,"Lima",607,2027-02-10,239,2026-11-22T23:00:58.778612+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-CUN,"Cancun",SCL,"Santiago",609,2027-01-26,1,2026-11-25T19:01:06.789134+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-MEX,"Mexico City",MAD,"Madrid",609,2027-01-25,64,2026-11-22T18:00:59.275507+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-NYC,"New York",MIL,"Milan",616,2026-12-05,91,2026-11-25T06:01:06.798209+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-SCL,"Santiago",MAD,"Madrid",618,2026-11-29,31,2026-11-23T00:01:01.903673+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-SFO,"San Francisco",SEL,"Seoul",620,2026-12-04,33,2026-11-25T05:01:04.568902+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-LON,"London",MIA,"Miami",620,2027-02-18,122,2026-11-25T11:01:06.174953+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-CHI,"Chicago",MAD,"Madrid",622,2027-04-21,10,2026-11-25T14:01:05.996321+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-BUE,"Buenos Aires",MIA,"Miami",622,2027-04-28,112,2026-11-25T10:01:04.963507+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-BKK,"Bangkok",FRA,"Frankfurt",630,2027-02-18,9,2026-11-23T15:01:04.9203+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-LIS,"Lisbon",SAO,"Sao Paulo",630,2027-03-09,108,2026-11-26T07:01:04.314359+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-LON,"London",SFO,"San Francisco",632,2027-05-03,41,2026-11-25T08:01:07.31828+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-LON,"London",LAS,"Las Vegas",633,2027-09-06,12,2026-11-24T04:01:03.120301+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-SYD,"Sydney",LAX,"Los Angeles",636,2027-03-09,35,2026-11-25T04:01:04.335613+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-SFO,"San Francisco",SIN,"Singapore",638,2027-04-23,7,2026-11-24T03:00:59.808463+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-MAD,"Madrid",MEX,"Mexico City",646,2027-02-02,67,2026-11-22T18:01:00.216856+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-NYC,"New York",TYO,"Tokyo",647,2027-01-16,212,2026-11-25T09:01:08.749538+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-BOS,"Boston",MAD,"Madrid",647,2027-05-18,6,2026-11-25T17:01:07.5376+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-BKK,"Bangkok",LON,"London",650,2026-12-27,49,2026-11-23T10:01:04.209425+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-LON,"London",TYO,"Tokyo",652,2026-12-02,282,2026-11-23T11:01:03.442005+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-LAX,"Los Angeles",LON,"London",652,2027-01-14,57,2026-11-25T01:01:06.173568+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-SFO,"San Francisco",TYO,"Tokyo",653,2026-12-02,75,2026-11-25T06:01:06.798209+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-BUE,"Buenos Aires",MEX,"Mexico City",653,2026-12-16,62,2026-11-26T04:01:04.494948+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-SAO,"Sao Paulo",LIS,"Lisbon",655,2027-02-22,262,2026-11-26T06:01:06.438699+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-HKG,"Hong Kong",SFO,"San Francisco",655,2027-03-07,12,2026-11-24T03:00:59.506388+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-BUE,"Buenos Aires",CUN,"Cancun",663,2027-05-01,73,2026-11-26T02:01:03.30091+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-MAD,"Madrid",PUJ,"Punta Cana",664,2027-02-12,122,2026-11-23T05:01:02.020828+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-NYC,"New York",BUE,"Buenos Aires",672,2026-11-29,75,2026-11-24T14:01:04.144031+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-LAX,"Los Angeles",ROM,"Rome",676,2027-01-22,35,2026-11-24T07:01:02.204172+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-NYC,"New York",ATH,"Athens",680,2027-08-28,28,2026-11-24T11:01:37.300536+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-BKK,"Bangkok",LAX,"Los Angeles",681,2027-03-19,74,2026-11-24T18:01:06.963517+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-SFO,"San Francisco",PAR,"Paris",682,2027-01-12,25,2026-11-24T17:01:05.633019+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-PUJ,"Punta Cana",BUE,"Buenos Aires",682,2026-12-05,9,2026-11-26T03:01:02.44668+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-NYC,"New York",SEL,"Seoul",684,2027-01-21,77,2026-11-25T17:01:06.561578+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-MAD,"Madrid",SAO,"Sao Paulo",685,2026-11-26,105,2026-11-26T07:01:05.63304+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-MIA,"Miami",LIS,"Lisbon",687,2027-01-20,16,2026-11-25T06:01:07.615052+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-SCL,"Santiago",CUN,"Cancun",690,2027-09-19,4,2026-11-23T01:01:02.224941+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-ORL,"Orlando",LON,"London",693,2027-04-01,3,2026-11-24T14:01:02.911365+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-CUN,"Cancun",MAD,"Madrid",695,2027-02-09,62,2026-11-23T05:01:02.020828+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-BOS,"Boston",ROM,"Rome",704,2027-05-07,9,2026-11-24T09:01:34.238919+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-PAR,"Paris",SAO,"Sao Paulo",704,2027-03-05,93,2026-11-26T08:01:05.42234+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-DUB,"Dublin",CHI,"Chicago",710,2026-12-18,2,2026-11-23T20:01:00.174096+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-PAR,"Paris",TYO,"Tokyo",712,2027-05-16,407,2026-11-23T14:01:02.375971+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-PUJ,"Punta Cana",MAD,"Madrid",715,2026-12-27,6,2026-11-23T06:01:02.54875+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-MIL,"Milan",SAO,"Sao Paulo",716,2027-03-01,65,2026-11-26T11:01:06.106227+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-SAO,"Sao Paulo",ROM,"Rome",717,2027-02-08,227,2026-11-26T09:01:04.719605+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-SAO,"Sao Paulo",LON,"London",717,2027-02-09,91,2026-11-26T08:01:05.42234+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-LAX,"Los Angeles",SYD,"Sydney",727,2027-02-09,38,2026-11-25T04:01:03.539284+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-LIS,"Lisbon",RIO,"Rio de Janeiro",727,2027-03-02,202,2026-11-26T13:01:04.228167+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-MAD,"Madrid",BUE,"Buenos Aires",730,2027-03-03,470,2026-11-25T21:01:07.51478+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-TYO,"Tokyo",SFO,"San Francisco",731,2026-12-14,14,2026-11-25T06:01:07.615052+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-LAX,"Los Angeles",SIN,"Singapore",732,2026-11-27,12,2026-11-24T19:01:02.849593+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-CPT,"Cape Town",LON,"London",732,2026-11-30,9,2026-11-23T12:01:01.68769+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-TYO,"Tokyo",LON,"London",734,2027-03-01,23,2026-11-23T12:00:59.584355+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-MAD,"Madrid",CUN,"Cancun",740,2027-09-13,118,2026-11-23T05:01:00.908085+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-SAO,"Sao Paulo",FRA,"Frankfurt",743,2027-03-27,25,2026-11-26T12:01:05.666703+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-SAO,"Sao Paulo",MIL,"Milan",743,2027-03-16,48,2026-11-26T11:01:06.106227+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-FRA,"Frankfurt",SAO,"Sao Paulo",744,2027-02-17,85,2026-11-26T12:01:06.660413+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-MEX,"Mexico City",BUE,"Buenos Aires",749,2027-01-26,67,2026-11-26T05:01:05.073411+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-TYO,"Tokyo",LAX,"Los Angeles",750,2027-10-21,25,2026-11-25T00:01:05.531906+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-CHI,"Chicago",LON,"London",750,2027-02-11,25,2026-11-25T07:01:02.59017+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-ROM,"Rome",SAO,"Sao Paulo",755,2027-03-15,49,2026-11-26T09:01:04.719605+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-RIO,"Rio de Janeiro",MIA,"Miami",759,2027-04-29,13,2026-11-25T18:01:07.654286+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-SYD,"Sydney",SFO,"San Francisco",762,2027-03-07,8,2026-11-24T03:00:59.808463+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-DEL,"Delhi",NYC,"New York",765,2027-03-02,11,2026-11-25T18:01:06.895271+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-LON,"London",SAO,"Sao Paulo",767,2027-03-05,93,2026-11-26T09:01:03.467492+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-RIO,"Rio de Janeiro",LIS,"Lisbon",772,2027-04-09,32,2026-11-26T12:01:06.660413+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-BOG,"Bogota",MAD,"Madrid",773,2027-02-19,47,2026-11-22T21:00:57.824828+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-HKG,"Hong Kong",LAX,"Los Angeles",773,2027-05-31,51,2026-11-24T19:01:02.849593+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-BUE,"Buenos Aires",ORL,"Orlando",773,2027-05-06,8,2026-11-25T20:01:05.152026+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-BCN,"Barcelona",BUE,"Buenos Aires",784,2027-02-15,203,2026-11-25T22:01:07.794274+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-MAD,"Madrid",SCL,"Santiago",785,2027-03-16,50,2026-11-23T01:01:01.469145+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-MAD,"Madrid",BOG,"Bogota",788,2027-01-19,54,2026-11-22T21:00:57.824828+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-NYC,"New York",DEL,"Delhi",788,2027-02-19,42,2026-11-25T18:01:06.895271+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-PAR,"Paris",RIO,"Rio de Janeiro",797,2027-04-19,135,2026-11-26T14:01:05.978872+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-TYO,"Tokyo",PAR,"Paris",800,2027-06-11,31,2026-11-23T14:01:02.375971+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-DUB,"Dublin",BOS,"Boston",803,2026-11-28,2,2026-11-24T09:01:24.135248+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-LAS,"Las Vegas",LON,"London",805,2027-03-01,6,2026-11-25T00:01:05.531906+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-SAO,"Sao Paulo",PAR,"Paris",806,2027-02-01,65,2026-11-26T08:01:03.430601+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-SEL,"Seoul",SFO,"San Francisco",819,2027-02-21,12,2026-11-25T05:01:04.568902+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-CHI,"Chicago",DUB,"Dublin",824,2027-01-01,6,2026-11-25T10:01:05.506875+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-BUE,"Buenos Aires",MAD,"Madrid",825,2027-02-24,270,2026-11-25T21:01:07.51478+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-LON,"London",SYD,"Sydney",840,2027-03-07,144,2026-11-23T12:01:00.600903+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-MEX,"Mexico City",PAR,"Paris",846,2027-02-25,22,2026-11-22T19:01:02.005522+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-BUE,"Buenos Aires",NYC,"New York",858,2027-03-12,33,2026-11-24T14:01:04.144031+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-DPS,"Bali",LAX,"Los Angeles",860,2027-02-15,38,2026-11-24T21:01:00.756011+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-LIM,"Lima",MAD,"Madrid",867,2027-04-07,80,2026-11-22T23:00:58.778612+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-ROM,"Rome",BUE,"Buenos Aires",872,2027-02-04,73,2026-11-25T23:01:04.476015+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-SEL,"Seoul",NYC,"New York",877,2026-12-04,65,2026-11-25T17:01:07.5376+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-RIO,"Rio de Janeiro",PAR,"Paris",880,2027-02-08,18,2026-11-26T14:01:05.341779+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-BUE,"Buenos Aires",BCN,"Barcelona",888,2027-02-03,118,2026-11-25T22:01:06.577375+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-PAR,"Paris",MEX,"Mexico City",891,2027-05-10,46,2026-11-22T19:01:02.005522+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-SIN,"Singapore",LAX,"Los Angeles",907,2027-04-12,2,2026-11-21T03:01:01.514038+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-PAR,"Paris",BUE,"Buenos Aires",934,2027-03-25,90,2026-11-26T03:01:03.205587+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-SYD,"Sydney",LON,"London",947,2027-02-01,29,2026-11-23T12:01:00.600903+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-BUE,"Buenos Aires",ROM,"Rome",954,2027-04-13,61,2026-11-25T22:01:07.794274+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-CHI,"Chicago",TYO,"Tokyo",960,2027-04-25,15,2026-11-25T07:01:03.286499+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-MEX,"Mexico City",TYO,"Tokyo",1004,2027-01-27,59,2026-11-22T20:01:00.564196+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-BUE,"Buenos Aires",LON,"London",1009,2027-04-12,37,2026-11-26T04:01:03.248174+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-BUE,"Buenos Aires",PAR,"Paris",1010,2027-03-15,40,2026-11-26T03:01:03.205587+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-LON,"London",BUE,"Buenos Aires",1054,2026-11-30,55,2026-11-26T04:01:04.494948+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-TYO,"Tokyo",MEX,"Mexico City",1085,2027-01-23,17,2026-11-22T20:01:00.936966+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-SFO,"San Francisco",SYD,"Sydney",1151,2027-01-20,16,2026-11-24T03:00:59.506388+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
-TYO,"Tokyo",CHI,"Chicago",1160,2026-12-22,2,2026-11-24T09:01:47.951561+00:00,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+MIL,"Milan",MAD,"Madrid",20,2027-01-11,115,2026-11-29T12:01:10.665Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+BCN,"Barcelona",PMI,"Palma de Mallorca",25,2027-01-04,50,2026-11-29T12:01:13.413Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+LAX,"Los Angeles",SFO,"San Francisco",26,2027-02-02,32,2026-11-28T17:01:14.729Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+LIS,"Lisbon",MAD,"Madrid",30,2027-02-12,86,2026-11-30T14:01:13.301Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+SAO,"Sao Paulo",RIO,"Rio de Janeiro",31,2027-02-11,416,2026-11-30T09:01:42.974Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+MIL,"Milan",LON,"London",32,2026-12-20,85,2026-11-29T13:01:13.461Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+BCN,"Barcelona",MIL,"Milan",33,2026-12-31,88,2026-11-29T13:01:07.210Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+MIL,"Milan",BCN,"Barcelona",33,2026-12-14,136,2026-11-29T13:01:07.211Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+MAD,"Madrid",LON,"London",34,2027-01-16,106,2026-11-30T13:01:14.272Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+PMI,"Palma de Mallorca",MAD,"Madrid",34,2026-12-03,15,2026-11-29T12:01:12.480Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+PMI,"Palma de Mallorca",BCN,"Barcelona",34,2026-12-01,27,2026-11-29T12:01:13.413Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+MAD,"Madrid",PMI,"Palma de Mallorca",36,2027-01-09,31,2026-11-29T12:01:12.480Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+ROM,"Rome",BCN,"Barcelona",37,2027-01-12,139,2026-11-30T15:01:15.464Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+LON,"London",DUB,"Dublin",37,2027-02-23,62,2026-11-30T16:01:50.622Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+FRA,"Frankfurt",LON,"London",37,2027-01-24,145,2026-11-30T19:01:12.506Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+LAS,"Las Vegas",SFO,"San Francisco",38,2027-01-16,3,2026-12-01T03:01:06.537Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+SFO,"San Francisco",LAS,"Las Vegas",38,2027-01-09,29,2026-12-01T03:01:06.538Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+LON,"London",BCN,"Barcelona",39,2027-01-20,108,2026-11-30T15:01:11.094Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+BCN,"Barcelona",ROM,"Rome",39,2027-01-14,163,2026-11-30T15:01:15.464Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+VIE,"Vienna",ROM,"Rome",39,2027-01-22,107,2026-11-29T04:01:37.520Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+MAD,"Madrid",MIL,"Milan",39,2027-03-11,105,2026-11-29T12:01:10.665Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+PAR,"Paris",MIL,"Milan",39,2027-01-16,146,2026-11-29T16:01:39.660Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+LIS,"Lisbon",BCN,"Barcelona",39,2027-01-19,149,2026-11-29T10:01:09.797Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+BOG,"Bogota",MDE,"Medellin",39,2027-02-04,34,2026-11-30T12:01:09.468Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+LON,"London",MIL,"Milan",39,2027-01-24,79,2026-11-29T13:01:13.461Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+LON,"London",MAD,"Madrid",40,2027-01-13,80,2026-11-30T13:01:14.272Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+BCN,"Barcelona",LON,"London",40,2026-12-08,73,2026-11-30T15:01:11.094Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+PAR,"Paris",BCN,"Barcelona",40,2027-01-16,199,2026-11-30T15:01:12.960Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+MIL,"Milan",PAR,"Paris",40,2027-01-18,277,2026-11-29T16:01:39.661Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+DUB,"Dublin",LON,"London",40,2026-12-05,34,2026-11-30T16:01:50.622Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+ROM,"Rome",VIE,"Vienna",42,2027-01-14,129,2026-11-29T04:01:37.520Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+LAX,"Los Angeles",LAS,"Las Vegas",43,2027-01-19,37,2026-12-01T02:01:06.459Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+MDE,"Medellin",BOG,"Bogota",43,2027-01-23,10,2026-11-30T12:01:09.468Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+DUB,"Dublin",PAR,"Paris",44,2027-01-25,64,2026-11-29T16:01:40.998Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+RIO,"Rio de Janeiro",SAO,"Sao Paulo",44,2027-02-08,55,2026-11-30T09:01:42.974Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+MIL,"Milan",LIS,"Lisbon",44,2027-01-13,121,2026-11-29T13:01:11.207Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+MAD,"Madrid",LIS,"Lisbon",45,2026-12-10,65,2026-11-30T14:01:13.301Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+LON,"London",FRA,"Frankfurt",45,2026-12-26,40,2026-11-30T19:01:12.506Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+BER,"Berlin",BCN,"Barcelona",46,2027-01-14,325,2026-11-30T15:01:18.774Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+PAR,"Paris",DUB,"Dublin",46,2026-12-05,42,2026-11-29T16:01:40.998Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+ROM,"Rome",MAD,"Madrid",47,2027-02-18,63,2026-11-30T14:01:11.750Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+LIS,"Lisbon",MIL,"Milan",47,2027-01-23,93,2026-11-29T13:01:11.207Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+PMI,"Palma de Mallorca",LON,"London",47,2026-12-10,8,2026-11-29T14:01:05.680Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+LAS,"Las Vegas",LAX,"Los Angeles",48,2026-12-15,14,2026-12-01T02:01:06.459Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+BCN,"Barcelona",LIS,"Lisbon",48,2027-01-21,158,2026-11-29T10:01:09.797Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+MAD,"Madrid",DUB,"Dublin",49,2026-12-29,39,2026-11-29T12:01:11.443Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+ROM,"Rome",PAR,"Paris",49,2027-01-15,403,2026-11-30T18:01:48.092Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+ROM,"Rome",LON,"London",50,2027-02-03,74,2026-11-30T16:01:46.807Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+ATH,"Athens",MIL,"Milan",50,2027-01-21,111,2026-11-29T18:01:36.839Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+LON,"London",ROM,"Rome",51,2027-01-16,142,2026-11-30T16:01:46.807Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+DUB,"Dublin",BCN,"Barcelona",51,2026-12-03,53,2026-11-29T13:01:08.323Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+SFO,"San Francisco",LAX,"Los Angeles",52,2027-01-20,21,2026-11-28T17:01:14.729Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+MAD,"Madrid",ROM,"Rome",53,2027-01-16,98,2026-11-30T14:01:11.750Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+PMI,"Palma de Mallorca",BER,"Berlin",54,2026-12-24,13,2026-11-30T20:01:44.631Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+LON,"London",PMI,"Palma de Mallorca",54,2026-12-03,19,2026-11-29T14:01:05.679Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+BCN,"Barcelona",PAR,"Paris",55,2027-01-14,312,2026-11-30T15:01:12.960Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+FRA,"Frankfurt",ROM,"Rome",56,2026-12-03,131,2026-11-28T23:01:21.579Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+PAR,"Paris",LON,"London",57,2026-12-09,164,2026-11-30T15:01:20.385Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+FRA,"Frankfurt",PMI,"Palma de Mallorca",57,2026-12-12,84,2026-11-30T18:01:55.211Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+BCN,"Barcelona",DUB,"Dublin",58,2026-12-20,13,2026-11-29T13:01:08.323Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+MIL,"Milan",ATH,"Athens",58,2027-02-20,53,2026-11-29T18:01:36.839Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+PAR,"Paris",ROM,"Rome",59,2026-12-11,229,2026-11-30T18:01:48.092Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+BCN,"Barcelona",BER,"Berlin",60,2027-01-14,150,2026-11-30T15:01:18.774Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+VIE,"Vienna",BCN,"Barcelona",60,2027-02-17,115,2026-11-29T03:01:28.024Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+DUB,"Dublin",MAD,"Madrid",60,2027-01-19,46,2026-11-29T12:01:11.443Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+LIS,"Lisbon",ROM,"Rome",60,2027-02-20,62,2026-11-29T13:01:09.654Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+LON,"London",PAR,"Paris",61,2027-01-06,184,2026-11-30T15:01:20.385Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+FRA,"Frankfurt",BCN,"Barcelona",61,2026-12-13,178,2026-11-28T22:01:11.458Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+BER,"Berlin",LON,"London",62,2027-02-23,279,2026-11-30T20:01:48.843Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+BER,"Berlin",PMI,"Palma de Mallorca",63,2027-01-25,82,2026-11-30T20:01:44.631Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+BER,"Berlin",ROM,"Rome",63,2027-01-17,212,2026-11-30T20:02:00.746Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+BCN,"Barcelona",VIE,"Vienna",64,2027-03-10,134,2026-11-29T03:01:28.024Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+LIS,"Lisbon",LON,"London",64,2027-02-18,86,2026-11-30T17:01:44.632Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+LON,"London",VIE,"Vienna",65,2027-02-08,88,2026-11-30T21:01:09.298Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+IST,"Istanbul",ATH,"Athens",65,2027-02-02,477,2026-12-01T00:01:14.760Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+LIS,"Lisbon",PAR,"Paris",65,2027-01-12,234,2026-11-30T18:01:50.461Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+VIE,"Vienna",LON,"London",66,2027-01-22,82,2026-11-30T21:01:09.298Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+VIE,"Vienna",PAR,"Paris",66,2027-02-07,323,2026-11-29T04:01:39.764Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+PAR,"Paris",VIE,"Vienna",66,2027-01-29,138,2026-11-29T04:01:39.764Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+ROM,"Rome",LIS,"Lisbon",67,2027-02-19,101,2026-11-29T13:01:09.654Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+LON,"London",BER,"Berlin",68,2027-02-28,84,2026-11-30T20:01:48.843Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+PAR,"Paris",MAD,"Madrid",69,2027-02-04,154,2026-11-30T14:01:10.403Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+MUC,"Munich",ROM,"Rome",69,2027-01-07,74,2026-11-29T00:01:13.774Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+LON,"London",LIS,"Lisbon",72,2027-01-06,103,2026-11-30T17:01:44.632Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+ATH,"Athens",ROM,"Rome",72,2027-01-22,157,2026-11-29T17:01:44.169Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+ROM,"Rome",BER,"Berlin",74,2027-01-25,119,2026-11-30T20:02:00.746Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+MAD,"Madrid",PAR,"Paris",75,2027-01-23,281,2026-11-30T14:01:10.403Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+BER,"Berlin",PAR,"Paris",75,2027-02-22,314,2026-11-30T20:01:58.309Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+PAR,"Paris",BER,"Berlin",76,2027-02-13,142,2026-11-30T20:01:58.309Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+LIS,"Lisbon",DUB,"Dublin",77,2026-12-21,20,2026-11-29T13:01:12.184Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+VIE,"Vienna",PMI,"Palma de Mallorca",78,2027-01-18,69,2026-11-30T21:01:10.330Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+ZRH,"Zurich",LON,"London",78,2026-12-08,31,2026-11-30T21:01:11.447Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+DUB,"Dublin",LIS,"Lisbon",78,2027-02-01,34,2026-11-29T13:01:12.184Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+BOG,"Bogota",CTG,"Cartagena",79,2027-01-16,39,2026-11-30T12:01:10.301Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+PAR,"Paris",LIS,"Lisbon",79,2027-02-04,270,2026-11-30T18:01:50.461Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+ATH,"Athens",IST,"Istanbul",80,2027-01-24,199,2026-12-01T00:01:14.760Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+PMI,"Palma de Mallorca",ZRH,"Zurich",80,2027-05-06,11,2026-11-29T05:01:09.256Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+ATH,"Athens",BCN,"Barcelona",80,2027-02-24,124,2026-11-29T10:01:12.446Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+MEX,"Mexico City",CUN,"Cancun",82,2027-01-20,46,2026-11-30T10:01:13.031Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+ROM,"Rome",FRA,"Frankfurt",82,2027-01-27,28,2026-11-28T23:01:21.579Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+ROM,"Rome",MUC,"Munich",82,2027-01-13,27,2026-11-29T00:01:13.774Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+AMS,"Amsterdam",LON,"London",83,2026-12-10,87,2026-11-30T16:01:48.855Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+ZRH,"Zurich",LIS,"Lisbon",83,2027-02-08,26,2026-11-29T05:01:08.291Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+LON,"London",AMS,"Amsterdam",84,2026-12-17,54,2026-11-30T16:01:48.855Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+PAR,"Paris",ATH,"Athens",84,2027-01-24,99,2026-11-29T15:01:41.325Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+ZRH,"Zurich",BCN,"Barcelona",86,2027-03-08,45,2026-11-29T04:01:46.396Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+ROM,"Rome",ATH,"Athens",86,2027-01-29,44,2026-11-29T17:01:44.169Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+ORL,"Orlando",BOS,"Boston",88,2027-01-07,13,2026-12-01T02:01:05.565Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+BER,"Berlin",LIS,"Lisbon",89,2027-01-12,130,2026-11-29T02:01:16.316Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+BCN,"Barcelona",FRA,"Frankfurt",90,2026-12-13,43,2026-11-28T22:01:11.458Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+ATH,"Athens",PAR,"Paris",90,2027-01-17,178,2026-11-29T15:01:41.325Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+CHI,"Chicago",ORL,"Orlando",91,2027-01-25,28,2026-11-28T16:01:09.296Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+LON,"London",MUC,"Munich",92,2026-12-09,40,2026-11-30T19:01:17.623Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+ROM,"Rome",CAI,"Cairo",92,2027-01-19,70,2026-11-29T18:01:35.101Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+LON,"London",ZRH,"Zurich",93,2027-01-17,34,2026-11-30T21:01:11.447Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+LON,"London",ATH,"Athens",93,2027-01-10,34,2026-11-30T17:01:41.849Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+ATH,"Athens",LON,"London",93,2027-01-27,111,2026-11-30T17:01:41.849Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+MUC,"Munich",LON,"London",95,2026-12-08,101,2026-11-30T19:01:17.623Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+BER,"Berlin",MAD,"Madrid",96,2027-01-19,128,2026-11-30T14:01:14.057Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+CAI,"Cairo",ROM,"Rome",98,2027-02-02,32,2026-11-29T18:01:35.101Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+IST,"Istanbul",VIE,"Vienna",100,2027-01-31,262,2026-11-29T04:01:41.951Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+CUN,"Cancun",MEX,"Mexico City",101,2027-02-19,44,2026-11-30T10:01:13.031Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+MAD,"Madrid",BER,"Berlin",101,2027-02-09,69,2026-11-30T14:01:14.057Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+VIE,"Vienna",IST,"Istanbul",103,2027-01-08,393,2026-11-29T04:01:41.950Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+BCN,"Barcelona",ATH,"Athens",103,2027-01-18,74,2026-11-29T10:01:12.446Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+BER,"Berlin",FRA,"Frankfurt",104,2027-01-17,176,2026-11-29T03:01:22.419Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+BER,"Berlin",IST,"Istanbul",105,2027-01-09,473,2026-11-30T20:01:52.829Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+IST,"Istanbul",BER,"Berlin",105,2026-12-21,171,2026-11-30T20:01:52.829Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+MUC,"Munich",IST,"Istanbul",105,2027-01-21,331,2026-11-29T01:01:27.486Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+LIS,"Lisbon",BER,"Berlin",105,2027-01-20,74,2026-11-29T02:01:16.316Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+BCN,"Barcelona",ZRH,"Zurich",106,2027-03-16,37,2026-11-29T04:01:46.396Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+CTG,"Cartagena",BOG,"Bogota",106,2026-12-02,4,2026-11-30T12:01:10.301Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+LIS,"Lisbon",ZRH,"Zurich",107,2027-02-12,36,2026-11-29T05:01:08.291Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+MUC,"Munich",BCN,"Barcelona",108,2027-03-04,111,2026-11-30T20:01:43.184Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+MIA,"Miami",NYC,"New York",109,2027-01-14,233,2026-11-30T00:01:12.218Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+NYC,"New York",ORL,"Orlando",109,2027-01-30,119,2026-11-28T17:01:16.310Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+FRA,"Frankfurt",MAD,"Madrid",109,2026-12-20,43,2026-11-28T22:01:12.847Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+BER,"Berlin",VIE,"Vienna",109,2027-01-15,159,2026-11-29T02:01:17.445Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+ATH,"Athens",MAD,"Madrid",109,2027-02-17,59,2026-11-29T11:01:47.988Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+AMS,"Amsterdam",BCN,"Barcelona",110,2027-02-27,165,2026-11-30T15:01:17.066Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+MUC,"Munich",PMI,"Palma de Mallorca",110,2027-04-17,82,2026-11-30T19:01:15.528Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+IST,"Istanbul",MUC,"Munich",110,2027-01-31,147,2026-11-29T01:01:27.486Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+BCN,"Barcelona",AMS,"Amsterdam",112,2027-01-13,179,2026-11-30T15:01:17.065Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+NYC,"New York",MIA,"Miami",113,2027-02-02,412,2026-11-30T00:01:12.218Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+BER,"Berlin",ATH,"Athens",114,2027-02-25,57,2026-11-29T02:01:14.990Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+FRA,"Frankfurt",PAR,"Paris",115,2027-01-17,99,2026-11-28T23:01:22.953Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+MAD,"Madrid",ATH,"Athens",115,2027-01-31,39,2026-11-29T11:01:47.988Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+PMI,"Palma de Mallorca",VIE,"Vienna",116,2026-12-17,7,2026-11-30T21:01:10.330Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+FRA,"Frankfurt",IST,"Istanbul",117,2026-12-03,576,2026-11-30T19:01:10.979Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+BCN,"Barcelona",MUC,"Munich",117,2027-01-16,76,2026-11-30T20:01:43.184Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+MAD,"Madrid",FRA,"Frankfurt",119,2027-03-13,36,2026-11-28T22:01:12.847Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+IST,"Istanbul",BCN,"Barcelona",119,2027-03-22,600,2026-11-29T11:01:41.865Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+ATH,"Athens",BER,"Berlin",119,2027-01-22,64,2026-11-29T02:01:14.990Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+IST,"Istanbul",FRA,"Frankfurt",120,2027-01-21,197,2026-11-30T19:01:10.979Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+ZRH,"Zurich",BER,"Berlin",122,2027-01-17,44,2026-11-29T03:01:20.746Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+ORL,"Orlando",NYC,"New York",124,2027-01-08,43,2026-11-28T17:01:16.310Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+BOS,"Boston",ORL,"Orlando",128,2027-01-30,35,2026-12-01T02:01:05.565Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+FRA,"Frankfurt",ATH,"Athens",128,2027-02-22,87,2026-11-28T23:01:25.122Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+LIS,"Lisbon",AMS,"Amsterdam",128,2027-02-24,137,2026-11-30T21:01:16.140Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+SIN,"Singapore",DPS,"Bali",131,2027-01-21,179,2026-11-30T22:01:28.042Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+BER,"Berlin",ZRH,"Zurich",133,2027-10-20,120,2026-11-29T03:01:20.746Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+IST,"Istanbul",LON,"London",133,2027-02-10,600,2026-11-30T16:02:07.217Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+CAI,"Cairo",IST,"Istanbul",133,2026-12-08,338,2026-11-29T18:01:42.253Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+NYC,"New York",LAS,"Las Vegas",134,2027-01-13,181,2026-12-01T02:01:07.910Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+FRA,"Frankfurt",LIS,"Lisbon",134,2027-01-28,90,2026-11-28T23:01:24.084Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+LIS,"Lisbon",FRA,"Frankfurt",134,2027-02-18,30,2026-11-28T23:01:24.084Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+IST,"Istanbul",ROM,"Rome",134,2027-01-20,600,2026-11-29T17:01:46.931Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+AMS,"Amsterdam",MAD,"Madrid",134,2027-01-19,71,2026-11-29T11:01:46.402Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+MAD,"Madrid",IST,"Istanbul",134,2027-04-26,380,2026-11-29T11:01:51.477Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+PMI,"Palma de Mallorca",FRA,"Frankfurt",135,2026-12-14,5,2026-11-30T18:01:55.211Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+ZRH,"Zurich",PMI,"Palma de Mallorca",135,2026-12-11,19,2026-11-29T05:01:09.256Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+MAD,"Madrid",MUC,"Munich",137,2026-12-24,51,2026-11-29T01:01:21.635Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+LAX,"Los Angeles",CHI,"Chicago",137,2027-02-20,45,2026-11-28T15:01:09.369Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+FRA,"Frankfurt",BER,"Berlin",138,2027-02-10,15,2026-11-29T03:01:22.419Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+DPS,"Bali",SIN,"Singapore",139,2026-12-03,212,2026-11-30T22:01:28.042Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+LAS,"Las Vegas",CHI,"Chicago",139,2027-01-18,3,2026-12-01T02:01:09.066Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+IST,"Istanbul",PAR,"Paris",140,2027-02-22,600,2026-11-29T15:01:47.350Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+ROM,"Rome",IST,"Istanbul",140,2027-01-10,403,2026-11-29T17:01:46.931Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+CHI,"Chicago",LAX,"Los Angeles",140,2026-12-11,56,2026-11-28T15:01:09.369Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+PAR,"Paris",IST,"Istanbul",141,2027-01-18,370,2026-11-29T15:01:47.350Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+AMS,"Amsterdam",PAR,"Paris",141,2027-01-16,73,2026-11-29T15:01:39.404Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+IST,"Istanbul",MAD,"Madrid",141,2027-06-08,372,2026-11-29T11:01:51.477Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+VIE,"Vienna",BER,"Berlin",142,2026-12-31,42,2026-11-29T02:01:17.445Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+ATH,"Athens",AMS,"Amsterdam",143,2027-02-16,92,2026-11-29T16:01:45.858Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+LON,"London",IST,"Istanbul",143,2027-01-07,600,2026-11-30T16:02:07.217Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+AMS,"Amsterdam",LIS,"Lisbon",143,2027-01-10,133,2026-11-30T21:01:16.140Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+AMS,"Amsterdam",IST,"Istanbul",144,2026-12-04,224,2026-11-29T16:01:47.632Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+MUC,"Munich",ATH,"Athens",148,2027-02-25,30,2026-11-29T01:01:25.003Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+SIN,"Singapore",BKK,"Bangkok",148,2027-04-14,89,2026-11-30T22:01:25.098Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+MAD,"Madrid",AMS,"Amsterdam",148,2027-01-15,43,2026-11-29T11:01:46.402Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+AMS,"Amsterdam",ROM,"Rome",149,2027-01-15,126,2026-11-30T21:01:13.707Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+BCN,"Barcelona",IST,"Istanbul",150,2026-12-14,482,2026-11-29T11:01:41.865Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+PAR,"Paris",FRA,"Frankfurt",151,2026-12-13,11,2026-11-28T23:01:22.954Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+IST,"Istanbul",AMS,"Amsterdam",151,2026-12-21,196,2026-11-29T16:01:47.632Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+CUN,"Cancun",MIA,"Miami",155,2026-12-08,8,2026-11-30T04:01:14.913Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+ATH,"Athens",FRA,"Frankfurt",155,2027-09-16,75,2026-11-28T23:01:25.122Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+PAR,"Paris",AMS,"Amsterdam",155,2026-12-10,101,2026-11-29T15:01:39.404Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+CHI,"Chicago",MIA,"Miami",155,2027-01-07,61,2026-11-28T14:01:11.308Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+ATH,"Athens",MUC,"Munich",158,2027-04-26,38,2026-11-29T01:01:25.003Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+BKK,"Bangkok",DPS,"Bali",159,2027-03-31,600,2026-11-29T19:01:22.178Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+BER,"Berlin",MUC,"Munich",160,2026-12-28,147,2026-11-29T03:01:21.614Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+IST,"Istanbul",CAI,"Cairo",160,2027-01-09,442,2026-11-29T18:01:42.253Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+MUC,"Munich",BER,"Berlin",162,2026-12-24,12,2026-11-29T03:01:21.614Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+MUC,"Munich",MAD,"Madrid",162,2027-01-29,71,2026-11-29T01:01:21.635Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+BER,"Berlin",AMS,"Amsterdam",164,2027-02-05,52,2026-11-29T02:01:13.800Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+PAR,"Paris",CAI,"Cairo",164,2027-01-10,175,2026-11-29T16:01:42.734Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+SCL,"Santiago",BUE,"Buenos Aires",165,2027-01-13,27,2026-11-30T06:01:12.597Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+BKK,"Bangkok",HKG,"Hong Kong",165,2027-05-01,238,2026-11-30T23:01:44.460Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+AMS,"Amsterdam",ATH,"Athens",166,2027-01-21,33,2026-11-29T16:01:45.858Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+BKK,"Bangkok",SIN,"Singapore",166,2027-04-03,369,2026-11-30T22:01:25.098Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+MUC,"Munich",PAR,"Paris",168,2026-12-03,109,2026-11-29T01:01:22.906Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+LIS,"Lisbon",MUC,"Munich",168,2027-01-16,108,2026-11-29T01:01:24.160Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+ROM,"Rome",AMS,"Amsterdam",171,2026-12-17,84,2026-11-30T21:01:13.707Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+PAR,"Paris",MUC,"Munich",171,2027-01-16,28,2026-11-29T01:01:22.906Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+LAX,"Los Angeles",NYC,"New York",172,2027-03-01,441,2026-11-30T00:01:13.882Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+HKG,"Hong Kong",BKK,"Bangkok",173,2027-01-21,67,2026-11-30T23:01:44.460Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+PMI,"Palma de Mallorca",MUC,"Munich",176,2026-12-06,19,2026-11-30T19:01:15.528Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+SEL,"Seoul",TYO,"Tokyo",176,2026-12-02,440,2026-11-30T23:01:38.869Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+LIM,"Lima",SCL,"Santiago",178,2027-03-14,11,2026-11-30T13:01:09.960Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+BUE,"Buenos Aires",SCL,"Santiago",180,2027-02-02,95,2026-11-30T06:01:12.597Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+SCL,"Santiago",LIM,"Lima",180,2027-04-01,32,2026-11-30T13:01:09.960Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+TYO,"Tokyo",SEL,"Seoul",180,2026-12-09,107,2026-11-30T23:01:38.869Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+YTO,"Toronto",ORL,"Orlando",180,2027-01-04,25,2026-11-29T22:01:04.008Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+MUC,"Munich",LIS,"Lisbon",180,2027-01-11,103,2026-11-29T01:01:24.160Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+AMS,"Amsterdam",BER,"Berlin",181,2027-03-08,24,2026-11-29T02:01:13.800Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+HKG,"Hong Kong",SEL,"Seoul",181,2027-03-09,51,2026-11-29T19:01:25.289Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+NYC,"New York",LAX,"Los Angeles",183,2026-12-13,268,2026-11-30T00:01:13.882Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+YTO,"Toronto",NYC,"New York",183,2026-12-24,91,2026-11-29T20:01:14.411Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+MIA,"Miami",LAS,"Las Vegas",189,2027-01-07,37,2026-12-01T03:01:07.367Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+BUE,"Buenos Aires",MVD,"Montevideo",190,2027-02-15,19,2026-11-30T08:01:07.402Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+MUC,"Munich",AMS,"Amsterdam",195,2026-12-10,22,2026-11-29T02:01:12.121Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+LAS,"Las Vegas",MIA,"Miami",196,2026-12-09,25,2026-12-01T03:01:07.367Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+LON,"London",CAI,"Cairo",196,2027-01-21,92,2026-11-29T14:01:06.438Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+BOS,"Boston",MIA,"Miami",197,2027-01-19,82,2026-12-01T01:01:09.923Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+BOS,"Boston",PUJ,"Punta Cana",197,2026-12-11,23,2026-12-01T01:01:11.365Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+MVD,"Montevideo",BUE,"Buenos Aires",197,2027-01-16,7,2026-11-30T08:01:07.402Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+LAX,"Los Angeles",MIA,"Miami",197,2027-01-19,86,2026-11-28T19:01:13.156Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+MIA,"Miami",CHI,"Chicago",198,2026-12-17,8,2026-11-28T14:01:11.308Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+MIA,"Miami",BOG,"Bogota",201,2027-02-13,28,2026-11-30T03:01:10.539Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+AMS,"Amsterdam",MUC,"Munich",206,2026-12-17,38,2026-11-29T02:01:12.122Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+YTO,"Toronto",MIA,"Miami",210,2027-04-18,39,2026-11-27T23:05:57.138Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+SEL,"Seoul",HKG,"Hong Kong",210,2026-11-30,92,2026-11-29T19:01:25.289Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+ORL,"Orlando",PUJ,"Punta Cana",211,2027-01-15,8,2026-11-28T18:01:11.598Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+CAI,"Cairo",PAR,"Paris",211,2027-02-24,90,2026-11-29T16:01:42.734Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+NYC,"New York",YTO,"Toronto",211,2027-01-28,34,2026-11-29T20:01:14.411Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+NYC,"New York",CHI,"Chicago",212,2027-01-29,82,2026-11-28T15:01:10.704Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+MVD,"Montevideo",RIO,"Rio de Janeiro",216,2027-05-09,124,2026-11-29T07:01:10.878Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+CAI,"Cairo",LON,"London",217,2027-02-04,34,2026-11-29T14:01:06.438Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+MIA,"Miami",LAX,"Los Angeles",218,2027-01-23,53,2026-11-28T19:01:13.157Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+CHI,"Chicago",LAS,"Las Vegas",222,2027-01-08,59,2026-12-01T02:01:09.066Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+LAS,"Las Vegas",NYC,"New York",223,2027-02-11,42,2026-12-01T02:01:07.910Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+MIA,"Miami",YTO,"Toronto",225,2027-04-12,4,2026-11-27T23:05:57.207Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+SAO,"Sao Paulo",SCL,"Santiago",227,2027-06-11,129,2026-11-30T09:01:38.775Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+DPS,"Bali",BKK,"Bangkok",232,2027-01-06,431,2026-11-29T19:01:22.178Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+SCL,"Santiago",RIO,"Rio de Janeiro",233,2027-05-13,65,2026-11-30T09:01:46.366Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+IST,"Istanbul",DXB,"Dubai",233,2027-02-25,600,2026-11-29T18:01:39.866Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+DXB,"Dubai",IST,"Istanbul",237,2027-02-24,491,2026-11-29T18:01:39.866Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+CHI,"Chicago",NYC,"New York",238,2027-01-19,79,2026-11-28T15:01:10.704Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+NYC,"New York",SFO,"San Francisco",238,2027-01-12,72,2026-11-28T16:01:11.790Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+DEL,"Delhi",DXB,"Dubai",240,2027-02-15,63,2026-11-30T22:01:23.533Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+ORL,"Orlando",CHI,"Chicago",243,2026-11-30,4,2026-11-28T16:01:09.296Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+ZRH,"Zurich",DXB,"Dubai",244,2027-01-25,85,2026-11-29T05:01:12.867Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+LAX,"Los Angeles",MEX,"Mexico City",246,2027-01-12,41,2026-11-30T02:01:12.013Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+MIA,"Miami",MEX,"Mexico City",248,2027-01-14,71,2026-11-30T04:01:11.948Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+MEX,"Mexico City",MIA,"Miami",248,2027-01-14,9,2026-11-30T04:01:11.949Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+ORL,"Orlando",YTO,"Toronto",249,2027-01-07,1,2026-11-29T22:01:04.008Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+BUE,"Buenos Aires",RIO,"Rio de Janeiro",250,2027-04-16,341,2026-11-30T06:01:11.469Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+HKG,"Hong Kong",TYO,"Tokyo",250,2026-12-28,176,2026-11-30T23:01:42.590Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+RIO,"Rio de Janeiro",SCL,"Santiago",251,2027-03-04,26,2026-11-30T09:01:46.366Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+MEX,"Mexico City",LAS,"Las Vegas",252,2027-01-19,12,2026-12-01T02:01:09.724Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+BER,"Berlin",DXB,"Dubai",252,2027-01-26,376,2026-11-29T03:01:25.227Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+NYC,"New York",MDE,"Medellin",254,2027-01-19,47,2026-11-29T22:01:07.385Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+PAR,"Paris",DXB,"Dubai",257,2027-02-16,330,2026-11-29T15:01:50.777Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+YTO,"Toronto",LAX,"Los Angeles",257,2027-02-19,32,2026-11-27T23:05:58.759Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+SAO,"Sao Paulo",MVD,"Montevideo",259,2026-12-01,121,2026-11-29T06:01:39.378Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+RIO,"Rio de Janeiro",BUE,"Buenos Aires",260,2027-03-12,90,2026-11-30T06:01:11.469Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+SCL,"Santiago",SAO,"Sao Paulo",260,2027-04-28,19,2026-11-30T09:01:38.775Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+DXB,"Dubai",CAI,"Cairo",260,2026-12-04,154,2026-11-29T18:01:44.154Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+CAI,"Cairo",DXB,"Dubai",262,2026-12-19,228,2026-11-29T18:01:44.154Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+HKG,"Hong Kong",SIN,"Singapore",262,2027-02-25,169,2026-11-29T18:01:45.001Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+DPS,"Bali",HKG,"Hong Kong",262,2027-02-20,179,2026-11-29T20:01:09.732Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+LAX,"Los Angeles",YTO,"Toronto",263,2027-01-06,15,2026-11-27T23:05:58.823Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+BUE,"Buenos Aires",SAO,"Sao Paulo",267,2026-12-13,86,2026-11-30T06:01:09.898Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+RIO,"Rio de Janeiro",MVD,"Montevideo",267,2027-02-15,8,2026-11-29T07:01:10.878Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+TYO,"Tokyo",HKG,"Hong Kong",269,2026-12-12,51,2026-11-30T23:01:42.590Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+YTO,"Toronto",CUN,"Cancun",269,2027-01-17,105,2026-12-01T00:01:12.159Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+MIA,"Miami",PUJ,"Punta Cana",269,2027-02-19,27,2026-11-28T22:01:07.591Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+SIN,"Singapore",TYO,"Tokyo",269,2027-01-18,72,2026-11-30T22:01:28.954Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+CHI,"Chicago",MEX,"Mexico City",271,2027-03-02,41,2026-11-28T14:01:08.907Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+SAO,"Sao Paulo",BUE,"Buenos Aires",273,2026-12-07,214,2026-11-30T06:01:09.898Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+AMS,"Amsterdam",DXB,"Dubai",273,2027-02-02,199,2026-11-29T17:01:37.799Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+MEX,"Mexico City",LAX,"Los Angeles",274,2027-01-26,22,2026-11-30T02:01:12.013Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+YTO,"Toronto",LAS,"Las Vegas",274,2027-02-12,6,2026-12-01T03:01:05.854Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+HKG,"Hong Kong",DPS,"Bali",278,2027-04-20,230,2026-11-29T20:01:09.732Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+BOG,"Bogota",MEX,"Mexico City",279,2027-04-05,74,2026-11-30T10:01:13.848Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+SEL,"Seoul",SIN,"Singapore",279,2026-12-12,78,2026-11-29T19:01:19.083Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+DXB,"Dubai",DEL,"Delhi",279,2027-04-19,223,2026-11-30T22:01:23.533Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+PUJ,"Punta Cana",MIA,"Miami",282,2026-12-07,8,2026-11-28T22:01:07.591Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+DEL,"Delhi",BKK,"Bangkok",282,2027-04-02,123,2026-11-29T19:01:24.029Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+DXB,"Dubai",PAR,"Paris",283,2027-01-14,264,2026-11-29T15:01:50.777Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+TYO,"Tokyo",BKK,"Bangkok",283,2027-04-16,151,2026-11-30T23:01:41.104Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+DEL,"Delhi",SIN,"Singapore",283,2027-01-19,15,2026-11-29T19:01:19.818Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+BKK,"Bangkok",SEL,"Seoul",283,2027-05-12,313,2026-11-29T19:01:23.381Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+MEX,"Mexico City",CHI,"Chicago",285,2027-03-10,13,2026-11-28T14:01:08.907Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+SIN,"Singapore",HKG,"Hong Kong",285,2027-01-26,46,2026-11-29T18:01:45.001Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+BKK,"Bangkok",TYO,"Tokyo",286,2027-04-05,504,2026-11-30T23:01:41.104Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+MUC,"Munich",DXB,"Dubai",287,2027-01-22,169,2026-11-29T01:01:28.634Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+BKK,"Bangkok",DEL,"Delhi",287,2027-03-04,30,2026-11-29T19:01:24.029Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+PUJ,"Punta Cana",ORL,"Orlando",288,2027-02-10,8,2026-11-28T18:01:11.598Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+MIA,"Miami",CUN,"Cancun",291,2027-01-07,48,2026-11-30T04:01:14.913Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+SFO,"San Francisco",NYC,"New York",291,2026-12-07,35,2026-11-28T16:01:11.790Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+YTO,"Toronto",PUJ,"Punta Cana",291,2027-01-11,28,2026-11-27T23:06:04.858Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+CUN,"Cancun",NYC,"New York",292,2027-01-15,11,2026-11-30T01:01:07.330Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+BOG,"Bogota",LIM,"Lima",292,2027-02-10,35,2026-11-30T12:01:08.328Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+LIM,"Lima",MIA,"Miami",294,2027-01-26,12,2026-11-30T04:01:08.879Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+DXB,"Dubai",LON,"London",294,2027-02-01,450,2026-11-30T16:01:58.728Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+SEL,"Seoul",BKK,"Bangkok",294,2027-08-22,334,2026-11-29T19:01:23.381Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+LIM,"Lima",BOG,"Bogota",295,2027-02-13,10,2026-11-30T12:01:08.328Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+PUJ,"Punta Cana",NYC,"New York",296,2026-12-22,2,2026-11-27T22:47:57.559Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+MIA,"Miami",BOS,"Boston",301,2027-02-11,12,2026-12-01T01:01:09.923Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+DXB,"Dubai",MUC,"Munich",301,2026-12-23,28,2026-11-29T01:01:28.634Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+PUJ,"Punta Cana",YTO,"Toronto",302,2026-12-26,3,2026-11-27T23:06:04.928Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+NYC,"New York",PUJ,"Punta Cana",303,2027-01-26,59,2026-11-27T22:47:57.488Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+DXB,"Dubai",ZRH,"Zurich",304,2027-01-25,80,2026-11-29T05:01:12.867Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+LAX,"Los Angeles",BOS,"Boston",305,2027-01-21,45,2026-12-01T01:01:10.557Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+SYD,"Sydney",DPS,"Bali",305,2027-02-17,143,2026-11-30T22:01:30.662Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+NYC,"New York",CUN,"Cancun",306,2027-02-06,142,2026-11-30T01:01:07.330Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+BUE,"Buenos Aires",LIM,"Lima",306,2027-05-06,91,2026-11-30T06:01:13.751Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+SAO,"Sao Paulo",LIM,"Lima",310,2027-02-17,146,2026-11-29T05:01:16.321Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+BOS,"Boston",LAX,"Los Angeles",313,2027-01-30,26,2026-12-01T01:01:10.557Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+DXB,"Dubai",BCN,"Barcelona",313,2027-02-15,90,2026-11-29T11:01:44.569Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+LIM,"Lima",MEX,"Mexico City",314,2026-12-24,9,2026-11-30T11:01:09.330Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+LIM,"Lima",BUE,"Buenos Aires",316,2027-05-06,18,2026-11-30T06:01:13.751Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+PTY,"Panama City",BOG,"Bogota",320,2027-01-21,15,2026-11-30T12:01:10.895Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+BOG,"Bogota",CUN,"Cancun",321,2027-03-06,34,2026-11-30T11:01:12.644Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+MEX,"Mexico City",ORL,"Orlando",322,2027-01-19,7,2026-11-30T05:01:09.964Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+FRA,"Frankfurt",DXB,"Dubai",322,2027-01-20,264,2026-11-30T19:01:13.973Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+BOS,"Boston",CUN,"Cancun",322,2026-12-08,14,2026-12-01T01:01:08.991Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+BOG,"Bogota",SCL,"Santiago",322,2027-03-06,12,2026-11-30T12:01:11.695Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+SAO,"Sao Paulo",PUJ,"Punta Cana",324,2027-02-28,98,2026-11-30T10:01:10.752Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+CUN,"Cancun",YTO,"Toronto",324,2026-12-26,3,2026-12-01T00:01:12.160Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+SFO,"San Francisco",MEX,"Mexico City",324,2027-03-24,23,2026-11-28T16:01:13.942Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+BOG,"Bogota",PTY,"Panama City",324,2027-02-17,15,2026-11-30T12:01:10.895Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+SIN,"Singapore",SEL,"Seoul",325,2027-06-23,63,2026-11-29T19:01:19.083Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+DPS,"Bali",SYD,"Sydney",325,2027-02-10,307,2026-11-30T22:01:30.663Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+PTY,"Panama City",CUN,"Cancun",326,2026-12-23,13,2026-11-29T09:01:21.538Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+BCN,"Barcelona",DXB,"Dubai",326,2027-02-05,204,2026-11-29T11:01:44.569Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+MEX,"Mexico City",PTY,"Panama City",329,2027-01-21,17,2026-11-29T08:01:12.552Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+MEX,"Mexico City",MDE,"Medellin",331,2027-02-13,9,2026-11-29T08:01:13.922Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+ORL,"Orlando",MEX,"Mexico City",333,2026-12-02,3,2026-11-30T05:01:09.964Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+LAX,"Los Angeles",CUN,"Cancun",334,2027-01-14,64,2026-11-30T03:01:05.887Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+TYO,"Tokyo",SIN,"Singapore",334,2027-01-27,19,2026-11-30T22:01:28.954Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+LIM,"Lima",SAO,"Sao Paulo",335,2027-02-04,14,2026-11-29T05:01:16.321Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+DXB,"Dubai",AMS,"Amsterdam",335,2027-02-16,49,2026-11-29T17:01:37.799Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+CHI,"Chicago",CUN,"Cancun",336,2027-01-14,49,2026-11-28T14:01:10.570Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+MAD,"Madrid",DXB,"Dubai",341,2027-01-18,204,2026-11-29T11:01:54.278Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+ORL,"Orlando",BOG,"Bogota",342,2026-12-15,12,2026-11-30T05:01:08.951Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+SYD,"Sydney",SIN,"Singapore",342,2027-02-16,24,2026-11-30T23:01:37.109Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+NYC,"New York",ZRH,"Zurich",344,2027-01-14,24,2026-11-30T21:01:12.499Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+DUB,"Dublin",NYC,"New York",345,2027-02-08,70,2026-11-27T23:03:08.679Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+YTO,"Toronto",LIS,"Lisbon",345,2027-03-06,42,2026-11-27T23:06:03.167Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+ORL,"Orlando",CUN,"Cancun",347,2026-12-29,15,2026-11-28T18:01:10.714Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+PTY,"Panama City",MEX,"Mexico City",348,2026-12-24,4,2026-11-29T08:01:12.552Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+DXB,"Dubai",BKK,"Bangkok",349,2027-01-29,600,2026-11-30T22:01:22.801Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+LON,"London",DXB,"Dubai",350,2027-01-18,600,2026-11-30T16:01:58.728Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+BOG,"Bogota",MIA,"Miami",351,2027-02-05,46,2026-11-30T03:01:10.539Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+MIA,"Miami",MDE,"Medellin",351,2027-01-21,20,2026-11-28T22:01:08.506Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+BOS,"Boston",LIS,"Lisbon",353,2027-02-08,16,2026-12-01T01:01:08.415Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+NYC,"New York",MEX,"Mexico City",353,2027-01-31,42,2026-11-28T21:01:07.437Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+TYO,"Tokyo",DPS,"Bali",353,2026-12-09,92,2026-11-29T20:01:11.730Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+CUN,"Cancun",ORL,"Orlando",354,2027-01-15,2,2026-11-28T18:01:10.714Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+BOS,"Boston",LON,"London",355,2027-02-08,34,2026-12-01T00:01:15.656Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+DXB,"Dubai",BER,"Berlin",355,2026-12-02,34,2026-11-29T03:01:25.227Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+YTO,"Toronto",MEX,"Mexico City",355,2027-01-21,59,2026-11-30T11:01:10.894Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+MIA,"Miami",LIM,"Lima",357,2027-02-24,53,2026-11-30T04:01:08.879Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+MIL,"Milan",NYC,"New York",357,2027-05-23,158,2026-11-27T22:47:56.090Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+NYC,"New York",DUB,"Dublin",358,2027-02-02,24,2026-11-27T23:03:08.601Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+NYC,"New York",BCN,"Barcelona",359,2027-01-13,63,2026-11-30T02:01:08.460Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+NYC,"New York",PAR,"Paris",360,2027-02-03,137,2026-11-30T00:01:07.376Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+CUN,"Cancun",PTY,"Panama City",360,2027-01-08,14,2026-11-29T09:01:21.538Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+MAD,"Madrid",NYC,"New York",361,2027-04-10,238,2026-11-30T00:01:08.631Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+ROM,"Rome",NYC,"New York",361,2027-05-17,106,2026-11-30T00:01:10.500Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+MAD,"Madrid",BOS,"Boston",364,2027-02-10,12,2026-12-01T01:01:07.820Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+MIA,"Miami",CTG,"Cartagena",367,2027-01-19,9,2026-11-30T15:01:38.336Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+MDE,"Medellin",MIA,"Miami",369,2026-12-06,30,2026-11-28T22:01:08.506Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+DXB,"Dubai",FRA,"Frankfurt",370,2027-02-04,20,2026-11-30T19:01:13.973Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+ROM,"Rome",BOS,"Boston",370,2027-05-17,9,2026-12-01T00:01:18.596Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+CUN,"Cancun",BOG,"Bogota",370,2027-04-21,8,2026-11-30T11:01:12.644Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+NYC,"New York",VIE,"Vienna",371,2027-02-01,43,2026-11-29T04:01:43.313Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+DXB,"Dubai",MAD,"Madrid",372,2026-12-23,34,2026-11-29T11:01:54.278Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+MIA,"Miami",PTY,"Panama City",373,2026-12-16,5,2026-11-30T04:01:14.174Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+BKK,"Bangkok",DXB,"Dubai",376,2027-02-19,264,2026-11-30T22:01:22.801Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+NYC,"New York",ROM,"Rome",377,2027-01-12,118,2026-11-30T00:01:10.500Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+NYC,"New York",CTG,"Cartagena",377,2027-01-22,6,2026-11-29T22:01:07.924Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+BER,"Berlin",NYC,"New York",378,2027-02-11,136,2026-11-29T03:01:23.681Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+AMS,"Amsterdam",NYC,"New York",378,2027-04-09,70,2026-11-27T23:03:07.167Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+BCN,"Barcelona",NYC,"New York",380,2027-03-02,167,2026-11-30T02:01:08.460Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+DPS,"Bali",TYO,"Tokyo",380,2027-06-09,284,2026-11-29T20:01:11.730Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+MEX,"Mexico City",NYC,"New York",381,2027-01-29,53,2026-11-28T21:01:07.437Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+PUJ,"Punta Cana",SAO,"Sao Paulo",382,2027-06-01,13,2026-11-30T10:01:10.752Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+MEX,"Mexico City",LIM,"Lima",383,2027-01-27,66,2026-11-30T11:01:09.330Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+PAR,"Paris",NYC,"New York",386,2027-01-29,248,2026-11-30T00:01:07.376Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+MVD,"Montevideo",SAO,"Sao Paulo",387,2026-12-29,14,2026-11-29T06:01:39.378Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+ROM,"Rome",CHI,"Chicago",388,2027-04-01,6,2026-12-01T03:01:08.650Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+NYC,"New York",BOG,"Bogota",390,2027-02-03,17,2026-11-30T01:01:10.175Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+SAO,"Sao Paulo",ORL,"Orlando",390,2027-03-09,457,2026-11-30T05:01:07.315Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+YTO,"Toronto",PAR,"Paris",391,2027-06-17,56,2026-11-27T23:06:00.275Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+ZRH,"Zurich",NYC,"New York",392,2027-02-12,93,2026-11-30T21:01:12.499Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+SAO,"Sao Paulo",CUN,"Cancun",395,2027-03-19,34,2026-11-30T10:01:09.511Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+MIA,"Miami",SCL,"Santiago",398,2027-01-21,12,2026-11-30T04:01:12.945Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+SYD,"Sydney",BKK,"Bangkok",398,2027-02-20,83,2026-11-29T20:01:13.264Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+SAO,"Sao Paulo",BOG,"Bogota",400,2027-03-16,100,2026-11-29T05:01:14.327Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+SIN,"Singapore",SYD,"Sydney",400,2027-04-11,61,2026-11-30T23:01:37.109Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+CUN,"Cancun",LIM,"Lima",404,2027-03-14,8,2026-11-30T13:01:10.451Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+SCL,"Santiago",BOG,"Bogota",404,2027-07-21,7,2026-11-30T12:01:11.696Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+MDE,"Medellin",MEX,"Mexico City",407,2027-05-15,5,2026-11-29T08:01:13.923Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+DUB,"Dublin",CHI,"Chicago",408,2027-02-28,6,2026-11-28T15:01:12.216Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+LAX,"Los Angeles",PAR,"Paris",409,2027-01-29,47,2026-11-28T18:01:13.264Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+SFO,"San Francisco",SEL,"Seoul",410,2027-04-13,32,2026-11-28T17:01:09.688Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+NYC,"New York",PTY,"Panama City",410,2027-01-12,21,2026-11-29T22:01:06.436Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+NYC,"New York",RIO,"Rio de Janeiro",410,2027-04-30,58,2026-11-29T07:01:06.419Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+LIS,"Lisbon",YTO,"Toronto",412,2027-04-13,16,2026-11-27T23:06:03.234Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+LIS,"Lisbon",NYC,"New York",413,2027-03-16,106,2026-11-30T02:01:06.998Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+MEX,"Mexico City",SFO,"San Francisco",415,2027-02-05,2,2026-11-28T16:01:13.942Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+NYC,"New York",AMS,"Amsterdam",415,2027-04-21,21,2026-11-27T23:03:07.080Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+ATH,"Athens",NYC,"New York",416,2027-04-16,65,2026-11-27T22:47:52.678Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+BOG,"Bogota",ORL,"Orlando",417,2026-12-20,10,2026-11-30T05:01:08.951Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+VIE,"Vienna",NYC,"New York",420,2027-01-21,108,2026-11-29T04:01:43.313Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+FRA,"Frankfurt",MIA,"Miami",421,2027-01-12,68,2026-11-28T23:01:26.266Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+MAD,"Madrid",LAX,"Los Angeles",421,2027-01-21,20,2026-11-28T18:01:14.963Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+LAX,"Los Angeles",SEL,"Seoul",421,2027-03-03,70,2026-11-28T19:01:08.411Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+CUN,"Cancun",SFO,"San Francisco",422,2027-02-05,2,2026-11-28T16:01:12.821Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+MIA,"Miami",RIO,"Rio de Janeiro",423,2027-01-31,38,2026-11-30T05:01:05.636Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+SFO,"San Francisco",CUN,"Cancun",423,2027-02-06,17,2026-11-28T16:01:12.821Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+PAR,"Paris",CHI,"Chicago",423,2027-01-14,17,2026-12-01T03:01:07.958Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+BOG,"Bogota",SAO,"Sao Paulo",426,2027-03-04,34,2026-11-29T05:01:14.327Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+DUB,"Dublin",BOS,"Boston",428,2027-02-22,1,2026-12-01T00:01:16.525Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+MEX,"Mexico City",BOG,"Bogota",430,2026-12-09,16,2026-11-30T10:01:13.848Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+FRA,"Frankfurt",NYC,"New York",430,2027-01-15,195,2026-11-30T18:01:54.266Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+MUC,"Munich",NYC,"New York",430,2027-01-15,95,2026-11-30T19:01:16.212Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+CUN,"Cancun",MDE,"Medellin",432,2026-12-03,1,2026-11-29T09:01:22.452Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+LAX,"Los Angeles",MAD,"Madrid",435,2027-01-04,23,2026-11-28T18:01:14.963Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+PTY,"Panama City",MIA,"Miami",436,2026-12-21,19,2026-11-30T04:01:14.174Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+LAX,"Los Angeles",LON,"London",437,2027-01-13,52,2026-11-30T02:01:11.100Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+CHI,"Chicago",PAR,"Paris",437,2027-01-24,39,2026-12-01T03:01:07.958Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+NYC,"New York",MAD,"Madrid",439,2027-02-10,104,2026-11-30T00:01:08.631Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+LON,"London",NYC,"New York",440,2027-01-14,329,2026-11-30T00:01:05.851Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+MIA,"Miami",PAR,"Paris",441,2027-04-27,44,2026-11-28T21:01:13.989Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+LAX,"Los Angeles",SIN,"Singapore",448,2027-05-01,4,2026-11-28T19:01:11.771Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+ROM,"Rome",LAX,"Los Angeles",452,2027-02-11,21,2026-11-28T18:01:14.160Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+LON,"London",HKG,"Hong Kong",453,2027-05-02,81,2026-11-29T14:01:08.189Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+BOG,"Bogota",NYC,"New York",454,2026-12-16,12,2026-11-30T01:01:10.175Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+NYC,"New York",FRA,"Frankfurt",456,2027-02-05,28,2026-11-30T18:01:54.266Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+LON,"London",YTO,"Toronto",457,2027-01-15,42,2026-11-30T23:01:45.567Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+CHI,"Chicago",DUB,"Dublin",464,2027-07-11,10,2026-11-28T15:01:12.216Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+BKK,"Bangkok",SYD,"Sydney",464,2027-08-18,153,2026-11-29T20:01:13.264Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+CHI,"Chicago",ROM,"Rome",471,2027-07-11,23,2026-12-01T03:01:08.650Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+SIN,"Singapore",DEL,"Delhi",471,2026-11-30,2,2026-11-29T19:01:19.818Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+ORL,"Orlando",LON,"London",472,2027-10-01,4,2026-11-28T18:01:09.816Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+NYC,"New York",MUC,"Munich",475,2027-01-15,10,2026-11-30T19:01:16.212Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+BCN,"Barcelona",MIA,"Miami",475,2027-02-02,53,2026-11-29T10:01:07.745Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+NYC,"New York",LON,"London",477,2027-02-17,331,2026-11-30T00:01:05.851Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+MAD,"Madrid",CHI,"Chicago",477,2027-04-10,13,2026-11-28T15:01:11.645Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+MEX,"Mexico City",YTO,"Toronto",477,2027-01-07,8,2026-11-30T11:01:10.893Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+NYC,"New York",DXB,"Dubai",481,2027-04-04,244,2026-11-30T01:01:13.020Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+YTO,"Toronto",LON,"London",482,2027-03-01,63,2026-11-30T23:01:45.567Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+SAO,"Sao Paulo",NYC,"New York",485,2027-03-30,96,2026-11-30T01:01:08.415Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+CUN,"Cancun",SAO,"Sao Paulo",485,2027-04-22,4,2026-11-30T10:01:09.511Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+PAR,"Paris",MIA,"Miami",489,2027-01-12,58,2026-11-28T21:01:13.989Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+ROM,"Rome",MIA,"Miami",489,2027-03-10,68,2026-11-28T21:01:15.945Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+ORL,"Orlando",RIO,"Rio de Janeiro",489,2027-03-23,10,2026-11-29T07:01:12.104Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+MAD,"Madrid",MIA,"Miami",493,2027-02-02,82,2026-11-30T04:01:10.357Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+LIS,"Lisbon",MIA,"Miami",493,2027-01-11,28,2026-11-28T22:01:10.373Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+FRA,"Frankfurt",DEL,"Delhi",493,2027-02-21,44,2026-11-29T00:01:09.005Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+LON,"London",BKK,"Bangkok",494,2027-02-17,427,2026-11-30T16:02:02.197Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+SAO,"Sao Paulo",MIA,"Miami",496,2027-03-21,171,2026-11-30T03:01:11.370Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+BUE,"Buenos Aires",PUJ,"Punta Cana",496,2027-06-01,62,2026-11-30T07:01:08.439Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+NYC,"New York",LIM,"Lima",496,2027-09-18,31,2026-11-29T22:01:08.766Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+NYC,"New York",LIS,"Lisbon",497,2027-04-06,38,2026-11-30T02:01:06.997Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+BOS,"Boston",DUB,"Dublin",498,2027-04-23,7,2026-12-01T00:01:16.525Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+LIS,"Lisbon",BOS,"Boston",498,2026-12-28,2,2026-12-01T01:01:08.415Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+IST,"Istanbul",NYC,"New York",498,2027-04-08,600,2026-11-27T22:47:54.460Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+RIO,"Rio de Janeiro",ORL,"Orlando",498,2027-05-14,33,2026-11-29T07:01:12.104Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+MIA,"Miami",LIS,"Lisbon",501,2027-02-17,13,2026-11-28T22:01:10.373Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+MDE,"Medellin",NYC,"New York",501,2027-06-24,2,2026-11-29T22:01:07.386Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+LAX,"Los Angeles",ROM,"Rome",502,2027-03-01,15,2026-11-28T18:01:14.160Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+LAS,"Las Vegas",CUN,"Cancun",504,2026-12-25,2,2026-12-01T02:01:10.263Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+YTO,"Toronto",ROM,"Rome",505,2027-01-22,23,2026-11-27T23:06:01.712Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+NYC,"New York",BER,"Berlin",509,2027-02-01,20,2026-11-29T03:01:23.681Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+LON,"London",CHI,"Chicago",511,2027-02-14,20,2026-11-30T03:01:08.239Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+ZRH,"Zurich",BKK,"Bangkok",514,2026-12-01,190,2026-11-29T05:01:10.895Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+NYC,"New York",HKG,"Hong Kong",515,2027-03-01,20,2026-11-29T23:01:06.604Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+CHI,"Chicago",FRA,"Frankfurt",517,2027-05-04,6,2026-11-28T15:01:13.640Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+PAR,"Paris",YTO,"Toronto",518,2027-03-11,25,2026-11-27T23:06:00.339Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+MIA,"Miami",ROM,"Rome",522,2027-02-02,17,2026-11-28T21:01:15.945Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+DEL,"Delhi",LON,"London",522,2027-02-11,54,2026-11-30T17:01:54.744Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+HKG,"Hong Kong",SYD,"Sydney",523,2027-03-06,101,2026-11-29T20:01:06.683Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+RIO,"Rio de Janeiro",NYC,"New York",526,2027-04-06,18,2026-11-29T07:01:06.419Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+PAR,"Paris",LAX,"Los Angeles",527,2027-01-30,100,2026-11-28T18:01:13.264Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+MIA,"Miami",MAD,"Madrid",529,2027-03-24,42,2026-11-30T04:01:10.357Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+SAO,"Sao Paulo",MEX,"Mexico City",530,2027-03-03,47,2026-11-29T06:01:40.790Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+PTY,"Panama City",NYC,"New York",531,2027-03-01,10,2026-11-29T22:01:06.436Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+BOG,"Bogota",BUE,"Buenos Aires",533,2027-04-21,40,2026-11-30T07:01:13.137Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+LAX,"Los Angeles",TYO,"Tokyo",535,2027-03-01,169,2026-11-30T02:01:09.833Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+SCL,"Santiago",MEX,"Mexico City",536,2027-02-05,4,2026-11-29T08:01:10.765Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+LIM,"Lima",CUN,"Cancun",539,2026-12-30,9,2026-11-30T13:01:10.451Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+MIA,"Miami",LON,"London",539,2027-01-18,8,2026-11-28T21:01:12.493Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+BUE,"Buenos Aires",BOG,"Bogota",539,2027-02-18,22,2026-11-30T07:01:13.136Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+MDE,"Medellin",CUN,"Cancun",541,2027-01-06,17,2026-11-29T09:01:22.452Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+SCL,"Santiago",MIA,"Miami",543,2027-05-21,8,2026-11-30T04:01:12.945Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+SCL,"Santiago",PUJ,"Punta Cana",543,2027-05-01,20,2026-11-30T13:01:12.813Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+PAR,"Paris",BKK,"Bangkok",543,2027-02-02,519,2026-11-29T15:01:53.170Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+LAS,"Las Vegas",MEX,"Mexico City",547,2026-12-20,1,2026-12-01T02:01:09.724Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+LAX,"Los Angeles",BKK,"Bangkok",551,2027-02-26,104,2026-11-28T19:01:09.604Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+SAO,"Sao Paulo",MAD,"Madrid",553,2027-03-23,492,2026-11-30T08:01:11.982Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+VIE,"Vienna",BKK,"Bangkok",555,2027-05-03,465,2026-11-29T04:01:45.293Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+LON,"London",CPT,"Cape Town",556,2026-12-01,129,2026-11-30T17:01:52.854Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+DXB,"Dubai",NYC,"New York",557,2027-01-13,460,2026-11-30T01:01:13.020Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+LON,"London",MIA,"Miami",557,2027-03-13,74,2026-11-28T21:01:12.493Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+NYC,"New York",SAO,"Sao Paulo",559,2027-03-10,24,2026-11-30T01:01:08.415Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+AMS,"Amsterdam",DPS,"Bali",559,2026-11-29,264,2026-11-29T17:01:41.537Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+BKK,"Bangkok",VIE,"Vienna",564,2027-05-03,14,2026-11-29T04:01:45.293Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+LON,"London",ORL,"Orlando",565,2027-01-10,10,2026-11-28T18:01:09.816Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+FRA,"Frankfurt",BKK,"Bangkok",567,2026-12-06,600,2026-11-30T18:01:57.820Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+MUC,"Munich",BKK,"Bangkok",573,2026-12-06,222,2026-11-29T02:01:10.749Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+MEX,"Mexico City",BCN,"Barcelona",576,2027-01-19,13,2026-11-29T07:01:13.167Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+LON,"London",BOS,"Boston",578,2026-12-03,14,2026-12-01T00:01:15.656Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+LON,"London",SEL,"Seoul",578,2027-05-10,64,2026-11-29T15:01:38.233Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+LON,"London",LAX,"Los Angeles",580,2026-12-05,136,2026-11-30T02:01:11.100Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+LON,"London",SIN,"Singapore",580,2027-03-03,30,2026-11-29T14:01:07.121Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+BOG,"Bogota",LAX,"Los Angeles",584,2027-04-28,1,2026-11-29T23:01:09.504Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+SFO,"San Francisco",LON,"London",585,2027-01-01,22,2026-11-28T16:01:10.315Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+CUN,"Cancun",SCL,"Santiago",586,2027-01-19,2,2026-11-30T13:01:12.293Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+MIA,"Miami",BCN,"Barcelona",587,2027-04-01,19,2026-11-29T10:01:07.745Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+SYD,"Sydney",TYO,"Tokyo",587,2027-02-20,53,2026-11-29T20:01:10.757Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+MEX,"Mexico City",SAO,"Sao Paulo",588,2027-03-25,32,2026-11-29T06:01:40.790Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+BKK,"Bangkok",ZRH,"Zurich",589,2026-12-26,14,2026-11-29T05:01:10.895Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+CUN,"Cancun",BUE,"Buenos Aires",593,2027-04-02,17,2026-11-30T07:01:07.228Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+MIA,"Miami",BUE,"Buenos Aires",597,2027-03-16,22,2026-11-30T03:01:09.341Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+NYC,"New York",MIL,"Milan",597,2027-02-23,27,2026-11-27T22:47:56.023Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+LON,"London",DEL,"Delhi",598,2027-01-14,160,2026-11-30T17:01:54.744Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+SYD,"Sydney",HKG,"Hong Kong",598,2027-08-19,29,2026-11-29T20:01:06.683Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+MAD,"Madrid",PTY,"Panama City",599,2027-02-07,48,2026-11-29T09:01:24.178Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+FRA,"Frankfurt",SIN,"Singapore",599,2027-03-04,53,2026-11-29T00:01:08.351Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+SFO,"San Francisco",PAR,"Paris",603,2027-01-12,18,2026-11-28T16:01:10.930Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+CTG,"Cartagena",MIA,"Miami",603,2026-12-22,2,2026-11-28T22:01:09.492Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+NYC,"New York",IST,"Istanbul",604,2027-02-04,271,2026-11-27T22:47:54.314Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+BUE,"Buenos Aires",MIA,"Miami",608,2027-04-28,96,2026-11-30T03:01:09.341Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+MAD,"Madrid",BKK,"Bangkok",608,2027-02-25,94,2026-11-29T12:01:08.917Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+AMS,"Amsterdam",BKK,"Bangkok",609,2026-12-01,411,2026-11-29T17:01:39.891Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+ROM,"Rome",YTO,"Toronto",609,2027-06-12,9,2026-11-27T23:06:01.778Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+SYD,"Sydney",LAX,"Los Angeles",612,2027-01-20,26,2026-11-30T02:01:12.657Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+NYC,"New York",BKK,"Bangkok",612,2027-01-05,93,2026-11-29T23:01:08.696Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+MAD,"Madrid",MEX,"Mexico City",616,2027-02-02,81,2026-11-30T10:01:11.887Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+SCL,"Santiago",CUN,"Cancun",616,2026-12-03,10,2026-11-30T13:01:12.293Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+PAR,"Paris",PUJ,"Punta Cana",617,2027-02-02,87,2026-11-29T16:01:44.214Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+BKK,"Bangkok",MAD,"Madrid",619,2026-12-18,15,2026-11-29T12:01:08.917Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+BOS,"Boston",ROM,"Rome",620,2027-05-07,15,2026-12-01T00:01:18.596Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+FRA,"Frankfurt",CPT,"Cape Town",620,2027-04-21,76,2026-11-29T00:01:10.217Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+MEX,"Mexico City",MAD,"Madrid",622,2027-02-02,49,2026-11-30T10:01:11.887Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+NYC,"New York",SEL,"Seoul",622,2027-01-01,64,2026-11-28T21:01:09.253Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+PUJ,"Punta Cana",SCL,"Santiago",624,2027-03-29,5,2026-11-30T13:01:12.813Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+SAO,"Sao Paulo",LIS,"Lisbon",625,2027-02-24,355,2026-11-30T08:01:10.057Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+BUE,"Buenos Aires",MEX,"Mexico City",626,2026-12-16,47,2026-11-30T07:01:11.850Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+NYC,"New York",ATH,"Athens",628,2027-01-01,23,2026-11-27T22:47:52.622Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+LAX,"Los Angeles",HKG,"Hong Kong",630,2027-01-21,30,2026-11-28T19:01:10.783Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+SCL,"Santiago",MAD,"Madrid",631,2027-03-21,44,2026-11-30T13:01:11.529Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+DEL,"Delhi",FRA,"Frankfurt",631,2026-12-21,10,2026-11-29T00:01:09.006Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+SIN,"Singapore",LON,"London",631,2027-03-02,16,2026-11-29T14:01:07.121Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+BKK,"Bangkok",FRA,"Frankfurt",632,2027-09-16,26,2026-11-30T18:01:57.820Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+LIS,"Lisbon",SAO,"Sao Paulo",638,2027-03-10,127,2026-11-30T08:01:10.057Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+SEL,"Seoul",LON,"London",639,2026-12-03,34,2026-11-29T15:01:38.233Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+MAD,"Madrid",LIM,"Lima",641,2027-02-12,323,2026-11-30T12:01:13.220Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+HKG,"Hong Kong",LON,"London",642,2026-12-01,26,2026-11-29T14:01:08.189Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+MAD,"Madrid",PUJ,"Punta Cana",643,2027-02-10,149,2026-11-30T14:01:16.882Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+TYO,"Tokyo",SYD,"Sydney",644,2027-08-26,40,2026-11-29T20:01:10.757Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+BKK,"Bangkok",LON,"London",646,2027-05-03,48,2026-11-30T16:02:02.198Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+NYC,"New York",TYO,"Tokyo",647,2027-01-17,157,2026-11-30T01:01:11.322Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+CHI,"Chicago",LON,"London",648,2027-02-11,6,2026-11-30T03:01:08.239Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+FRA,"Frankfurt",CHI,"Chicago",649,2027-05-05,4,2026-11-28T15:01:13.640Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+LON,"London",SFO,"San Francisco",649,2027-01-14,17,2026-11-28T16:01:10.315Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+LON,"London",CUN,"Cancun",649,2026-12-01,48,2026-11-29T09:01:20.058Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+BKK,"Bangkok",MUC,"Munich",651,2027-01-26,2,2026-11-29T02:01:10.749Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+MAD,"Madrid",TYO,"Tokyo",654,2027-05-19,113,2026-11-29T12:01:07.815Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+SAO,"Sao Paulo",BCN,"Barcelona",659,2027-04-09,57,2026-11-29T06:01:42.873Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+BKK,"Bangkok",PAR,"Paris",659,2027-03-23,34,2026-11-29T15:01:53.170Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+SFO,"San Francisco",TYO,"Tokyo",660,2027-01-18,42,2026-11-30T03:01:07.170Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+LON,"London",DPS,"Bali",662,2027-04-25,118,2026-11-29T14:01:09.340Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+BUE,"Buenos Aires",CUN,"Cancun",663,2027-05-01,47,2026-11-30T07:01:07.228Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+BOS,"Boston",PAR,"Paris",663,2026-12-12,14,2026-12-01T00:01:17.158Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+BCN,"Barcelona",MEX,"Mexico City",663,2027-02-01,36,2026-11-29T07:01:13.167Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+LON,"London",PUJ,"Punta Cana",663,2027-01-25,65,2026-11-29T14:01:10.003Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+SFO,"San Francisco",HKG,"Hong Kong",664,2027-01-05,26,2026-11-28T17:01:11.670Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+HKG,"Hong Kong",LAX,"Los Angeles",665,2027-02-02,21,2026-11-28T19:01:10.783Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+MIA,"Miami",SAO,"Sao Paulo",670,2026-12-09,14,2026-11-30T03:01:11.370Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+LIM,"Lima",NYC,"New York",676,2026-12-25,4,2026-11-29T22:01:08.766Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+RIO,"Rio de Janeiro",MIA,"Miami",685,2027-05-12,18,2026-11-30T05:01:05.636Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+SAO,"Sao Paulo",ROM,"Rome",687,2027-02-15,145,2026-11-30T08:01:15.058Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+NYC,"New York",BUE,"Buenos Aires",693,2026-11-30,76,2026-11-30T01:01:09.593Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+PAR,"Paris",BOS,"Boston",693,2027-07-14,8,2026-12-01T00:01:17.159Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+MAD,"Madrid",SAO,"Sao Paulo",698,2027-02-10,86,2026-11-30T08:01:11.982Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+RIO,"Rio de Janeiro",MAD,"Madrid",698,2027-04-22,16,2026-11-29T06:01:53.786Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+ROM,"Rome",SAO,"Sao Paulo",699,2027-03-15,34,2026-11-30T08:01:15.058Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+MEX,"Mexico City",SCL,"Santiago",700,2027-06-15,6,2026-11-29T08:01:10.765Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+BCN,"Barcelona",SAO,"Sao Paulo",701,2027-03-11,23,2026-11-29T06:01:42.873Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+LON,"London",RIO,"Rio de Janeiro",701,2027-03-01,92,2026-11-29T07:01:07.898Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+MAD,"Madrid",RIO,"Rio de Janeiro",702,2027-02-20,73,2026-11-29T06:01:53.786Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+FRA,"Frankfurt",TYO,"Tokyo",707,2027-02-21,249,2026-11-28T23:01:27.650Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+MAD,"Madrid",CUN,"Cancun",708,2027-01-21,175,2026-11-30T14:01:16.078Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+PAR,"Paris",SAO,"Sao Paulo",708,2027-03-05,68,2026-11-30T08:01:13.264Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+LON,"London",SAO,"Sao Paulo",708,2027-03-05,63,2026-11-30T08:01:14.279Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+LON,"London",TYO,"Tokyo",708,2027-03-02,300,2026-11-30T17:01:49.969Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+YTO,"Toronto",DEL,"Delhi",709,2027-03-08,159,2026-11-29T22:01:05.632Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+BCN,"Barcelona",LIM,"Lima",710,2027-02-03,56,2026-11-29T10:01:06.639Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+PAR,"Paris",TYO,"Tokyo",711,2027-05-04,384,2026-11-30T18:01:53.186Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+BKK,"Bangkok",LAX,"Los Angeles",711,2026-12-08,36,2026-11-28T19:01:09.604Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+SAO,"Sao Paulo",LON,"London",717,2027-02-09,69,2026-11-30T08:01:14.278Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+MAD,"Madrid",BOG,"Bogota",718,2027-02-09,78,2026-11-30T11:01:12.095Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+HKG,"Hong Kong",NYC,"New York",720,2026-11-30,14,2026-11-29T23:01:06.604Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+BKK,"Bangkok",NYC,"New York",722,2027-02-23,18,2026-11-29T23:01:08.696Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+MEX,"Mexico City",ROM,"Rome",726,2027-02-02,8,2026-11-29T08:01:09.410Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+LAX,"Los Angeles",SYD,"Sydney",727,2027-02-09,26,2026-11-30T02:01:12.657Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+LIS,"Lisbon",RIO,"Rio de Janeiro",727,2027-03-02,139,2026-11-30T09:01:45.163Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+PTY,"Panama City",MAD,"Madrid",727,2027-02-18,31,2026-11-29T09:01:24.178Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+FRA,"Frankfurt",PUJ,"Punta Cana",727,2027-01-12,101,2026-11-29T00:01:12.503Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+ORL,"Orlando",BUE,"Buenos Aires",728,2027-03-23,1,2026-11-30T05:01:08.099Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+CUN,"Cancun",MAD,"Madrid",730,2027-01-19,40,2026-11-30T14:01:16.078Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+TYO,"Tokyo",SFO,"San Francisco",731,2026-12-14,17,2026-11-30T03:01:07.170Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+LAX,"Los Angeles",BOG,"Bogota",732,2027-06-16,1,2026-11-29T23:01:09.504Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+SFO,"San Francisco",SIN,"Singapore",739,2027-09-01,3,2026-11-28T17:01:13.827Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+DEL,"Delhi",YTO,"Toronto",739,2027-01-28,30,2026-11-29T22:01:05.632Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+PAR,"Paris",CUN,"Cancun",741,2027-05-05,71,2026-11-29T09:01:20.956Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+NYC,"New York",DEL,"Delhi",743,2027-02-28,56,2026-11-28T21:01:11.001Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+SAO,"Sao Paulo",MIL,"Milan",743,2027-03-10,52,2026-11-30T09:01:43.686Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+LAX,"Los Angeles",DPS,"Bali",743,2026-12-30,17,2026-11-28T19:01:14.015Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+CPT,"Cape Town",LON,"London",744,2027-03-10,6,2026-11-30T17:01:52.854Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+FRA,"Frankfurt",CUN,"Cancun",745,2027-01-14,129,2026-11-29T00:01:11.403Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+SAO,"Sao Paulo",PAR,"Paris",746,2027-02-27,59,2026-11-30T08:01:13.264Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+BOG,"Bogota",MAD,"Madrid",749,2027-02-19,96,2026-11-30T11:01:12.095Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+TYO,"Tokyo",LAX,"Los Angeles",750,2027-10-21,18,2026-11-30T02:01:09.833Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+FRA,"Frankfurt",SAO,"Sao Paulo",754,2027-03-08,42,2026-11-30T09:01:44.341Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+CUN,"Cancun",PAR,"Paris",757,2027-05-05,8,2026-11-29T09:01:20.956Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+MEX,"Mexico City",LON,"London",759,2027-02-02,20,2026-11-29T08:01:06.275Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+BUE,"Buenos Aires",ORL,"Orlando",761,2027-09-20,7,2026-11-30T05:01:08.099Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+DEL,"Delhi",NYC,"New York",761,2027-03-02,12,2026-11-28T21:01:11.001Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+BKK,"Bangkok",AMS,"Amsterdam",763,2027-02-01,6,2026-11-29T17:01:39.891Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+MEX,"Mexico City",BUE,"Buenos Aires",768,2027-01-15,44,2026-11-30T07:01:11.850Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+SEL,"Seoul",LAX,"Los Angeles",770,2026-12-14,36,2026-11-28T19:01:08.412Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+MAD,"Madrid",SCL,"Santiago",776,2027-02-09,53,2026-11-30T13:01:11.530Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+SCL,"Santiago",NYC,"New York",780,2026-12-20,2,2026-11-29T23:01:04.947Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+SIN,"Singapore",NYC,"New York",781,2027-05-01,29,2026-11-29T23:01:07.585Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+BCN,"Barcelona",BUE,"Buenos Aires",784,2027-02-15,110,2026-11-30T06:01:06.860Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+PAR,"Paris",SFO,"San Francisco",784,2027-10-18,20,2026-11-28T16:01:10.930Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+MAD,"Madrid",BUE,"Buenos Aires",786,2027-03-25,407,2026-11-30T05:01:12.598Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+MIL,"Milan",SAO,"Sao Paulo",786,2027-03-01,35,2026-11-30T09:01:43.686Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+AMS,"Amsterdam",CPT,"Cape Town",787,2027-02-20,58,2026-11-29T17:01:42.640Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+MEX,"Mexico City",PAR,"Paris",789,2027-01-19,38,2026-11-30T11:01:08.588Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+RIO,"Rio de Janeiro",LIS,"Lisbon",794,2027-03-02,26,2026-11-30T09:01:45.163Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+NYC,"New York",SCL,"Santiago",795,2027-01-26,8,2026-11-29T23:01:04.947Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+BUE,"Buenos Aires",MAD,"Madrid",800,2027-03-03,230,2026-11-30T05:01:12.598Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+PAR,"Paris",RIO,"Rio de Janeiro",800,2027-03-04,116,2026-11-30T10:01:08.922Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+MDE,"Medellin",MAD,"Madrid",804,2027-02-06,20,2026-11-29T09:01:23.172Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+BOG,"Bogota",BCN,"Barcelona",804,2027-04-05,15,2026-11-29T10:01:05.454Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+ROM,"Rome",MEX,"Mexico City",807,2027-02-04,10,2026-11-29T08:01:09.410Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+ROM,"Rome",RIO,"Rio de Janeiro",808,2027-04-03,53,2026-11-29T07:01:09.290Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+PUJ,"Punta Cana",PAR,"Paris",812,2027-01-28,2,2026-11-29T16:01:44.214Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+ROM,"Rome",BUE,"Buenos Aires",816,2027-02-18,68,2026-11-30T06:01:07.884Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+CHI,"Chicago",MAD,"Madrid",816,2027-03-20,6,2026-11-28T15:01:11.645Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+LAS,"Las Vegas",LON,"London",817,2027-04-05,2,2026-12-01T03:01:04.953Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+SEL,"Seoul",SFO,"San Francisco",819,2027-02-21,10,2026-11-28T17:01:09.688Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+LON,"London",LAS,"Las Vegas",820,2026-12-15,8,2026-12-01T03:01:04.954Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+BUE,"Buenos Aires",NYC,"New York",833,2026-12-23,21,2026-11-30T01:01:09.593Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+PAR,"Paris",MEX,"Mexico City",835,2027-01-20,45,2026-11-30T11:01:08.588Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+TYO,"Tokyo",PAR,"Paris",838,2027-05-24,37,2026-11-30T18:01:53.186Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+TYO,"Tokyo",FRA,"Frankfurt",838,2027-05-23,4,2026-11-28T23:01:27.650Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+DPS,"Bali",AMS,"Amsterdam",840,2027-01-10,12,2026-11-29T17:01:41.537Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+TYO,"Tokyo",LON,"London",842,2027-05-15,28,2026-11-30T17:01:49.969Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+BCN,"Barcelona",BOG,"Bogota",842,2027-04-07,22,2026-11-29T10:01:05.454Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+TYO,"Tokyo",MAD,"Madrid",843,2027-02-15,2,2026-11-29T12:01:07.815Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+LIM,"Lima",MAD,"Madrid",846,2027-02-05,104,2026-11-30T12:01:13.220Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+MVD,"Montevideo",MAD,"Madrid",851,2027-04-08,16,2026-11-29T10:01:04.673Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+RIO,"Rio de Janeiro",ROM,"Rome",860,2027-03-03,26,2026-11-29T07:01:09.290Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+HKG,"Hong Kong",SFO,"San Francisco",861,2026-12-06,6,2026-11-28T17:01:11.670Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+DPS,"Bali",LAX,"Los Angeles",861,2026-12-08,31,2026-11-28T19:01:14.015Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+LON,"London",MEX,"Mexico City",861,2027-02-10,25,2026-11-29T08:01:06.275Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+LON,"London",SYD,"Sydney",865,2027-02-15,46,2026-11-30T17:01:51.228Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+AMS,"Amsterdam",SAO,"Sao Paulo",868,2027-02-05,27,2026-11-29T06:01:42.040Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+SYD,"Sydney",LON,"London",869,2027-03-15,18,2026-11-30T17:01:51.229Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+PUJ,"Punta Cana",MAD,"Madrid",870,2027-01-29,4,2026-11-30T14:01:16.882Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+MEX,"Mexico City",AMS,"Amsterdam",873,2027-03-12,10,2026-11-29T08:01:08.203Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+RIO,"Rio de Janeiro",PAR,"Paris",880,2027-02-08,15,2026-11-30T10:01:08.922Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+SAO,"Sao Paulo",DXB,"Dubai",880,2027-03-18,18,2026-11-29T06:01:50.851Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+TYO,"Tokyo",NYC,"New York",886,2027-02-03,21,2026-11-30T01:01:11.322Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+PUJ,"Punta Cana",FRA,"Frankfurt",886,2026-12-18,9,2026-11-29T00:01:12.503Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+NYC,"New York",SIN,"Singapore",889,2026-12-06,20,2026-11-29T23:01:07.585Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+SEL,"Seoul",NYC,"New York",897,2027-02-11,46,2026-11-28T21:01:09.253Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+MEX,"Mexico City",TYO,"Tokyo",912,2027-01-18,62,2026-11-30T11:01:10.102Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+AMS,"Amsterdam",MEX,"Mexico City",916,2027-01-14,34,2026-11-29T08:01:08.204Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+DPS,"Bali",LON,"London",917,2026-12-28,8,2026-11-29T14:01:09.340Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+SIN,"Singapore",LAX,"Los Angeles",917,2027-07-12,2,2026-11-28T19:01:11.771Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+BUE,"Buenos Aires",BCN,"Barcelona",918,2027-02-28,108,2026-11-30T06:01:06.860Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+MAD,"Madrid",MDE,"Medellin",919,2027-04-14,28,2026-11-29T09:01:23.172Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+CHI,"Chicago",TYO,"Tokyo",920,2027-07-11,17,2026-11-28T15:01:13.042Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+SAO,"Sao Paulo",FRA,"Frankfurt",928,2027-03-27,15,2026-11-30T09:01:44.341Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+CUN,"Cancun",FRA,"Frankfurt",939,2027-02-11,4,2026-11-29T00:01:11.403Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+LIM,"Lima",BCN,"Barcelona",941,2027-01-25,26,2026-11-29T10:01:06.639Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+SAO,"Sao Paulo",AMS,"Amsterdam",964,2027-10-08,33,2026-11-29T06:01:42.039Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+MAD,"Madrid",MVD,"Montevideo",968,2027-02-11,14,2026-11-29T10:01:04.673Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+PUJ,"Punta Cana",LON,"London",994,2026-12-26,3,2026-11-29T14:01:10.003Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+PAR,"Paris",BUE,"Buenos Aires",999,2027-03-25,53,2026-11-30T07:01:09.907Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+BOS,"Boston",MAD,"Madrid",1000,2026-12-23,4,2026-12-01T01:01:07.820Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+RIO,"Rio de Janeiro",LON,"London",1006,2027-06-22,8,2026-11-29T07:01:07.898Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+BUE,"Buenos Aires",ROM,"Rome",1008,2027-02-20,100,2026-11-30T06:01:07.884Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+BUE,"Buenos Aires",LON,"London",1009,2027-04-12,16,2026-11-30T07:01:10.817Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+BUE,"Buenos Aires",PAR,"Paris",1032,2027-03-22,43,2026-11-30T07:01:09.906Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+DXB,"Dubai",SAO,"Sao Paulo",1040,2027-02-05,249,2026-11-29T06:01:50.851Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+LON,"London",BUE,"Buenos Aires",1047,2027-02-10,43,2026-11-30T07:01:10.817Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+SYD,"Sydney",SFO,"San Francisco",1052,2026-12-02,2,2026-11-28T17:01:12.887Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+CPT,"Cape Town",AMS,"Amsterdam",1086,2027-07-10,2,2026-11-29T17:01:42.640Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+NYC,"New York",CPT,"Cape Town",1160,2026-12-19,54,2026-11-29T23:01:05.673Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+TYO,"Tokyo",CHI,"Chicago",1178,2026-12-22,2,2026-11-28T15:01:13.042Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+TYO,"Tokyo",MEX,"Mexico City",1178,2027-02-12,16,2026-11-30T11:01:10.102Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+CPT,"Cape Town",NYC,"New York",1234,2026-12-29,1,2026-11-29T23:01:05.674Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
+SFO,"San Francisco",SYD,"Sydney",1491,2026-12-05,2,2026-11-28T17:01:12.887Z,FlyMonth Flight Price Index (partner cached fares),CC BY 4.0
